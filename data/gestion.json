@@ -42,7 +42,7 @@
           "id": "4h3vlm0",
           "nombre": "Wouter",
           "qty": 2,
-          "estado": "reserva"
+          "estado": "completo"
         },
         {
           "id": "3vxujvx",
@@ -57,14 +57,14 @@
           "estado": "reserva"
         },
         {
-          "id": "1f6lnqv",
-          "nombre": "Dulce",
-          "qty": 2,
-          "estado": "pendiente"
-        },
-        {
           "id": "hk11blz",
           "nombre": "Dayan villarga",
+          "qty": 1,
+          "estado": "reserva"
+        },
+        {
+          "id": "xesasic",
+          "nombre": "Amiga dulce",
           "qty": 1,
           "estado": "reserva"
         }
