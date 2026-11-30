@@ -164,7 +164,9 @@
     },
     "2026-12-01": {
       "done": [
-        "gracias"
+        "gracias",
+        "no_tarde",
+        "hablarme"
       ]
     }
   }
