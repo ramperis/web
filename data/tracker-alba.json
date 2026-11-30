@@ -170,7 +170,8 @@
     },
     "2026-11-30": {
       "done": [
-        "limpiar"
+        "limpiar",
+        "llamada"
       ]
     }
   }
