@@ -184,6 +184,12 @@ nav.nav-light:not(.scrolled) .nav-links a:hover { color: var(--texto-claro); }
 nav.nav-light:not(.scrolled) .nav-cta { color: var(--texto-claro) !important; }
 .nav-cta:hover { background: #5a5638 !important; }
 
+/* ── LANG SWITCHER ── */
+.lang-switcher { display: flex; align-items: center; gap: 4px; margin-left: 16px; }
+.lang-btn { font-size: 20px; opacity: 0.5; text-decoration: none; transition: opacity 0.2s; line-height: 1; }
+.lang-btn:hover { opacity: 0.8; }
+.lang-btn.active { opacity: 1; }
+
 .nav-hamburger {
   display: none;
   flex-direction: column;
