@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -13,34 +13,288 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="apple-touch-icon" href="/img/favicon.png">
 <link rel="shortcut icon" href="/img/favicon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ram Peris · Breathwork and Sound Bath in Valencia</title>
-<meta name="description" content="Breathwork and sound bath sessions in Valencia. Individual, group and corporate. Reconnect with your body and find clarity. Message me on WhatsApp.">
+<meta name="google-site-verification" content="9k7x7eoLijDXmpAtr_9AqGVeg98mxg08i4IqptjSwPk" />
+<title>Ram Peris · Breathwork, Sound Baths and Sound Healing in Valencia</title>
+<meta name="description" content="Breathwork, sound bath and sound healing sessions in Valencia. To reduce stress, reconnect with your body and activate your wellbeing. Individual, group and corporate sessions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/base.css">
+<link rel="preconnect" href="https://w.behold.so">
+<link rel="preconnect" href="https://feeds.behold.so" crossorigin>
+<link rel="preload" href="/img/ram-peris-facilitador-exterior-valencia.webp" as="image" imagesrcset="/img/ram-peris-facilitador-exterior-valencia-480w.webp 480w, img/ram-peris-facilitador-exterior-valencia-800w.webp 800w, img/ram-peris-facilitador-exterior-valencia.webp 1200w" imagesizes="(max-width: 900px) 100vw, 50vw" fetchpriority="high">
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"></noscript>
+<style>
+  /* ── CRÍTICO: reset, variables, base, nav, above-the-fold ── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --tierra-noche:   #2E2010;
+    --tierra-media:   #5A3E1A;
+    --arena:          #F5F0E4;
+    --arena-oscura:   #EDE6D2;
+    --ambar:          #B87A3A;
+    --verde-oliva:    #424029;
+    --texto-principal:#2A1C08;
+    --texto-secundario:#6A5A40;
+    --texto-claro:    #F5EED8;
+    --texto-sutil:    #A09070;
+    --radio:          20px;
+    --gap:            20px;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: var(--arena); color: var(--texto-principal); font-size: 16px; line-height: 1.75; overflow-x: hidden; }
+  h1 { font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; }
+  h2 { font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+  h3 { font-weight: 600; line-height: 1.2; }
+  a { color: var(--ambar); text-decoration: none; }
+
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: 64px; padding: 0 8vw; display: flex; align-items: center; justify-content: space-between; transition: background 0.3s, box-shadow 0.3s; }
+  nav.nav-light { background: transparent; }
+  nav.nav-light.scrolled { background: rgba(245,240,228,0.96); backdrop-filter: blur(8px); box-shadow: 0 1px 12px rgba(42,28,8,0.08); }
+  .nav-logo { display: flex; align-items: center; text-decoration: none; height: 36px; }
+  .nav-logo img { height: 100%; width: auto; object-fit: contain; }
+  .logo-oscuro { display: block; }
+  .logo-claro  { display: none; }
+  nav.nav-light .logo-oscuro { display: none; }
+  nav.nav-light .logo-claro  { display: block; }
+  nav.nav-light.scrolled .logo-oscuro { display: block; }
+  nav.nav-light.scrolled .logo-claro  { display: none; }
+  .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+  .nav-links a { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; color: var(--texto-secundario); transition: color 0.2s; position: relative; }
+  nav.nav-light:not(.scrolled) .nav-links a { color: rgba(245,238,216,0.8); }
+  nav.nav-light:not(.scrolled) .nav-links a:hover { color: var(--texto-claro); }
+  .nav-links a:hover { color: var(--tierra-noche); }
+  @media (min-width: 901px) {
+    .nav-links { flex: 1; justify-content: center; position: relative; }
+    .nav-links > li:last-child { position: absolute; top: 50%; right: 0; transform: translateY(-50%); }
+  }
+  .nav-dropdown { position: relative; }
+  .nav-dropdown-menu { position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%) translateY(-4px); background: var(--arena); border: 1px solid rgba(42,28,8,0.1); border-radius: 16px; padding: 8px; min-width: 200px; box-shadow: 0 8px 32px rgba(42,28,8,0.12); opacity: 0; visibility: hidden; transition: opacity 0.2s, visibility 0.2s, transform 0.2s; }
+  .nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+  .nav-dropdown-menu a { display: block; padding: 10px 16px; font-size: 13px; font-weight: 500; color: var(--texto-principal) !important; text-transform: none; letter-spacing: 0; border-radius: 10px; transition: background 0.15s; }
+  .nav-dropdown-menu a:hover { background: var(--arena-oscura); }
+  .nav-cta { background: var(--verde-oliva) !important; color: var(--texto-claro) !important; padding: 9px 22px; border-radius: 100px; letter-spacing: 0.06em !important; transition: background 0.2s !important; }
+  nav.nav-light:not(.scrolled) .nav-cta { color: var(--texto-claro) !important; }
+  .nav-cta:hover { background: #5a5638 !important; }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--tierra-noche); border-radius: 2px; transition: all 0.3s; }
+  nav.nav-light:not(.scrolled) .nav-hamburger span { background: var(--texto-claro); }
+
+  .section-label { font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ambar); margin-bottom: 14px; display: block; }
+  .btn-primario { display: inline-flex; align-items: center; gap: 8px; background: var(--verde-oliva); color: var(--texto-claro); padding: 13px 26px; border-radius: 100px; font-size: 14px; font-weight: 600; text-decoration: none; margin-top: 20px; transition: background 0.2s, transform 0.15s; }
+  .btn-primario:hover { background: #5a5638; transform: translateY(-2px); }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+  }
+  @keyframes menuIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 900px) {
+    .nav-links.open { display: flex; flex-direction: column; align-items: flex-start; position: fixed; top: 64px; left: 0; right: 0; background: var(--arena); padding: 16px 8vw 32px; gap: 0; box-shadow: 0 8px 32px rgba(42,28,8,0.12); z-index: 999; animation: menuIn 0.22s ease; }
+    .nav-links.open > li { width: 100%; }
+    .nav-links.open > li > a, nav.nav-light .nav-links.open > li > a, nav.nav-light:not(.scrolled) .nav-links.open > li > a { display: block; padding: 13px 0; font-size: 15px; color: var(--texto-principal); border-bottom: 1px solid rgba(42,28,8,0.07); width: 100%; }
+    .nav-links.open > li:last-child > a { border-bottom: none; }
+    nav .nav-links.open .nav-cta { background: none !important; border-radius: 0 !important; padding: 13px 0 !important; margin-top: 0 !important; color: var(--texto-principal) !important; letter-spacing: 0.08em !important; justify-content: flex-start !important; border-bottom: 1px solid rgba(42,28,8,0.07) !important; }
+    .nav-links.open .nav-dropdown-menu { display: none; flex-direction: column; position: static; opacity: 1; visibility: visible; transform: none; background: transparent; box-shadow: none; border: none; border-left: 2px solid var(--ambar); border-radius: 0; padding: 4px 0 8px 16px; min-width: 0; margin-bottom: 4px; }
+    .nav-links.open .nav-dropdown.expanded .nav-dropdown-menu { display: flex; }
+    .nav-links.open .nav-dropdown-menu a { font-size: 13px; color: var(--texto-secundario) !important; padding: 7px 0; border-radius: 0; text-transform: none; letter-spacing: 0; font-weight: 500; }
+    .nav-links.open .nav-dropdown-menu a:hover { background: transparent; color: var(--tierra-noche) !important; }
+    .nav-links.open .nav-dropdown > a::after { content: ' ›'; display: inline-block; transition: transform 0.2s; }
+    .nav-links.open .nav-dropdown.expanded > a::after { transform: rotate(90deg); }
+    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  }
+</style>
+<link rel="preload" href="/css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/css/base.css"></noscript>
+<style>
+  /* Hero home */
+  .hero-home { height: 80vh; min-height: 560px; display: grid; grid-template-columns: 1fr 1fr; background: var(--tierra-noche); overflow: hidden; padding-top: 64px; }
+  .hero-home-content { display: flex; flex-direction: column; justify-content: center; padding: 48px 5vw 80px 8vw; }
+  .hero-home-h1 { font-size: clamp(36px, 5vw, 60px); font-weight: 800; color: var(--texto-claro); line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 20px; }
+  .hero-home-sub { font-size: clamp(14px, 1.4vw, 17px); color: rgba(245,238,216,0.7); max-width: 400px; line-height: 1.7; margin-bottom: 36px; font-weight: 400; }
+  .hero-home-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-home-image { position: relative; overflow: hidden; border-radius: 28px 0 0 28px; margin: 20px 0 20px 0; }
+  .hero-home-image img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+  .hero-home-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--tierra-noche) 0%, transparent 25%); }
+  .btn-hero-sec { display: inline-flex; align-items: center; gap: 8px; color: var(--texto-claro); padding: 13px 24px; border-radius: 100px; font-size: 14px; font-weight: 600; text-decoration: none; border: 1.5px solid rgba(245,238,216,0.25); transition: border-color 0.2s; }
+  .btn-hero-sec:hover { border-color: rgba(245,238,216,0.6); }
+
+
+
+  /* Events */
+  .eventos-lista { border-top: 1px solid rgba(42,28,8,0.12); margin-top: 8px; }
+  .evento { display: grid; grid-template-columns: 60px 1fr auto; align-items: center; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(42,28,8,0.12); text-decoration: none; color: inherit; transition: padding-left 0.2s; }
+  .evento:hover { padding-left: 8px; }
+  .evento-fecha { text-align: center; }
+  .evento-dia { font-size: 26px; font-weight: 800; color: var(--ambar); line-height: 1; }
+  .evento-mes { font-size: 9px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--texto-sutil); margin-top: 2px; }
+  .evento-info h3 { font-size: 15px; font-weight: 600; color: var(--tierra-noche); margin-bottom: 2px; }
+  .evento-info p { font-size: 13px; color: var(--texto-secundario); font-weight: 400; }
+  .evento-btn { font-size: 11px; font-weight: 600; color: var(--verde-oliva); border: 1.5px solid var(--verde-oliva); padding: 5px 12px; border-radius: 100px; white-space: nowrap; text-decoration: none; transition: background 0.2s, color 0.2s; }
+  .evento-btn:hover { background: var(--verde-oliva); color: var(--texto-claro); }
+
+  @media (max-width: 900px) {
+    .hero-home { grid-template-columns: 1fr; height: auto; }
+    .hero-home-image { display: none; }
+    .sesion-desc { display: none; }
+    .hero-home-image { order: -1; height: 50vw; border-radius: 0; margin: 0; }
+    .sesiones-grid { grid-template-columns: repeat(2, 1fr); }
+    .evento { grid-template-columns: 60px 1fr; }
+    .evento-btn { display: none; }
+  }
+
+  @media (max-width: 768px) {
+    .sesiones-grid { grid-template-columns: 1fr; gap: 12px; }
+    .sesion-card { display: flex; flex-direction: row; align-items: center; gap: 16px; padding: 14px; background: rgba(245,238,216,0.06); border: 1px solid rgba(245,238,216,0.08); border-radius: 16px; }
+    .sesion-card:hover { transform: none; box-shadow: none; }
+    .sesion-card-img-wrap { width: 72px; height: 72px; flex-shrink: 0; border-radius: 12px; overflow: hidden; }
+    .sesion-card-img { width: 100%; height: 100%; }
+    .sesion-card-body { flex: 1; min-width: 0; padding: 0; }
+    .sesion-card h3 { font-size: 15px; color: var(--texto-claro); margin-bottom: 4px; }
+    .sesion-desc { display: block; font-size: 12px; color: rgba(245,238,216,0.45); margin-bottom: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.4; }
+    .sesion-link { display: none; }
+    .sesion-card::after { content: '→'; font-size: 16px; color: var(--ambar); flex-shrink: 0; margin-left: 8px; }
+  }
+
+  /* Instagram section */
+  .ig-section { background: var(--arena-oscura); padding: 80px 0 96px; }
+  .ig-inner { max-width: 100%; padding-left: 8vw; padding-right: 8vw; }
+  .ig-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 40px; gap: 16px; flex-wrap: wrap; }
+  .ig-label { font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--texto-sutil); margin-bottom: 8px; }
+  .ig-title { font-size: clamp(22px, 3vw, 30px); font-weight: 800; color: var(--texto-principal); line-height: 1.2; }
+  .ig-title span { color: var(--verde-oliva); }
+  .ig-cta { display: inline-flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 700; color: var(--texto-claro); background: var(--verde-oliva); padding: 12px 22px; border-radius: 100px; text-decoration: none; letter-spacing: 0.02em; transition: background 0.2s, transform 0.2s; white-space: nowrap; flex-shrink: 0; }
+  .ig-cta:hover { background: var(--tierra-media); transform: translateY(-1px); }
+  .ig-cta svg { width: 16px; height: 16px; fill: var(--texto-claro); }
+  .ig-divider { width: 48px; height: 2px; background: var(--ambar); margin-bottom: 40px; }
+  .ig-placeholder { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  .ig-placeholder-item { aspect-ratio: 1; background: var(--arena); border-radius: 10px; animation: shimmer 1.8s ease-in-out infinite; }
+  .ig-placeholder-item:nth-child(odd) { animation-delay: 0.3s; }
+  @keyframes shimmer { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+  behold-widget { --behold-column-count: 6; --behold-gap: 10px; --behold-border-radius: 10px; display: block; width: 100%; }
+  @media (max-width: 768px) {
+    .ig-section { padding: 60px 0 72px; }
+    .ig-inner { padding-left: 24px; padding-right: 24px; }
+    behold-widget { --behold-column-count: 3; --behold-gap: 6px; --behold-border-radius: 8px; }
+    .ig-placeholder { grid-template-columns: repeat(3, 1fr); }
+    .ig-placeholder-item:nth-child(n+4) { display: none; }
+  }
+  @media (max-width: 480px) { .ig-header { flex-direction: column; align-items: flex-start; } }
+  @media (max-width: 768px) { behold-widget { --behold-column-count: 3 !important; } }
+
+  /* ══ REVIEWS ══ */
+  .testimonios-header { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 24px; margin-bottom: 32px; }
+  .reviews-rating-block { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex-shrink: 0; }
+  .rating-score { display: flex; align-items: baseline; gap: 8px; }
+  .rating-number { font-size: 40px; font-weight: 800; color: var(--texto-principal); line-height: 1; }
+  .rating-stars-big { display: flex; gap: 3px; }
+  .star-big { font-size: 20px; color: #FBBC04; }
+  .rating-meta { display: flex; align-items: center; gap: 8px; }
+  .google-logo-small { font-size: 11px; color: var(--texto-sutil); font-weight: 500; }
+  .rating-count { font-size: 11px; color: var(--texto-sutil); }
+  @media (max-width: 640px) { .testimonios-header { flex-direction: column; align-items: flex-start; } .reviews-rating-block { align-items: flex-start; } }
+  .review-card { background: #ffffff; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 4px 16px rgba(0,0,0,0.08); }
+  .review-header { display: flex; align-items: center; gap: 12px; }
+  .review-avatar { width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; color: #fff; }
+  .review-author-info { flex: 1; min-width: 0; }
+  .review-author-name { font-size: 13px; font-weight: 600; color: #202124; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .review-author-meta { font-size: 11px; color: #70757a; margin-top: 1px; }
+  .review-google-logo { flex-shrink: 0; margin-left: auto; }
+  .review-stars-row { display: flex; align-items: center; gap: 8px; }
+  .review-stars { display: flex; gap: 2px; }
+  .star { color: #FBBC04; font-size: 14px; line-height: 1; }
+  .review-date { font-size: 11px; color: #70757a; }
+  .review-text { font-size: 13px; line-height: 1.65; color: #3c4043; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .review-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 8px; border-top: 1px solid #f1f3f4; margin-top: auto; }
+  .review-helpful { font-size: 11px; color: #70757a; }
+  .review-source { display: flex; align-items: center; gap: 4px; font-size: 10px; color: #70757a; font-weight: 500; }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://ramperis.com/#ram",
-  "name": "Ram Peris",
-  "url": "https://ramperis.com/en/",
-  "image": "https://ramperis.com/img/ram-peris-facilitador-presencia-bienestar.webp",
-  "description": "Breathwork and sound healing facilitator based in Valencia.",
-  "jobTitle": "Wellness Facilitator",
-  "address": { "@type": "PostalAddress", "addressLocality": "Valencia", "addressCountry": "ES" },
-  "sameAs": ["https://instagram.com/ram_peris", "https://tiktok.com/@ram_peris"]
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
+      "@id": "https://ramperis.com/#business",
+      "name": "Ram Peris | Soundhealing & Breathwork",
+      "url": "https://ramperis.com",
+      "logo": "https://ramperis.com/img/logo-oscuro.webp",
+      "image": "https://ramperis.com/img/ram-peris-facilitador-presencia-bienestar.webp",
+      "description": "Breathwork, sound bath and men's circles facilitator in Valencia. Individual and group sessions to release tension, reconnect with your body and return to your centre.",
+      "telephone": "+34641654863",
+      "email": "hola@ramperis.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Valencia",
+        "addressRegion": "Comunidad Valenciana",
+        "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.4699,
+        "longitude": -0.3763
+      },
+      "areaServed": [{ "@type": "City", "name": "Valencia" }],
+      "sameAs": [
+        "https://www.instagram.com/ram_peris",
+        "https://www.tiktok.com/@ram_peris"
+      ],
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "09:00",
+        "closes": "21:00"
+      }],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de Ram Peris",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sound Bath", "url": "https://ramperis.com/bano-sonido" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Breathwork", "url": "https://ramperis.com/breathwork" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vibrational Massage", "url": "https://ramperis.com/masaje-vibracional" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Men's Circles", "url": "https://ramperis.com/circulos-hombres" } }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ramperis.com/#ram",
+      "name": "Ram Peris",
+      "givenName": "Ramón",
+      "familyName": "Peris",
+      "url": "https://ramperis.com/sobre-mi",
+      "image": "https://ramperis.com/img/ram-peris-facilitador-presencia-bienestar.webp",
+      "jobTitle": "Breathwork & Sound Facilitator",
+      "description": "Facilitador de breathwork y sonido certificado IBF. Sessions de baños de sonido, breathwork, masaje vibracional y círculos de hombres en Valencia.",
+      "knowsAbout": ["Breathwork", "Sound Therapy", "Baños de sonido", "Vibrational Massage", "Men's Circles"],
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "Breathwork Training 100h – IBF Certified", "credentialCategory": "certificate", "recognizedBy": { "@type": "Organization", "name": "International Breathwork Foundation" } },
+        { "@type": "EducationalOccupationalCredential", "name": "Sound Therapy Training 50h", "credentialCategory": "certificate" },
+        { "@type": "EducationalOccupationalCredential", "name": "Men's Leadership Program 70h", "credentialCategory": "certificate", "recognizedBy": { "@type": "Organization", "name": "Hijos de la Tierra" } },
+        { "@type": "EducationalOccupationalCredential", "name": "Kundalini Activation Training 50h", "credentialCategory": "certificate", "recognizedBy": { "@type": "Organization", "name": "Serpent Temple" } }
+      ],
+      "worksFor": { "@id": "https://ramperis.com/#business" },
+      "sameAs": ["https://www.instagram.com/ram_peris"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ramperis.com/#website",
+      "url": "https://ramperis.com",
+      "name": "Ram Peris",
+      "publisher": { "@id": "https://ramperis.com/#ram" }
+    }
+  ]
 }
 </script>
 <link rel="canonical" href="https://ramperis.com/en/">
-<link rel="alternate" hreflang="es" href="https://ramperis.com/">
-<link rel="alternate" hreflang="en" href="https://ramperis.com/en/">
-<link rel="alternate" hreflang="x-default" href="https://ramperis.com/">
+<link rel="alternate" href="https://ramperis.com" hreflang="es">
+<link rel="alternate" href="https://ramperis.com/en/" hreflang="en">
+<link rel="alternate" href="https://ramperis.com" hreflang="x-default">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ram Peris · Breathwork and Sound Bath in Valencia">
-<meta property="og:description" content="Breathwork and sound bath sessions in Valencia. Individual, group and corporate.">
+<meta property="og:title" content="Ram Peris · Breathwork and Sound Baths in Valencia">
+<meta property="og:description" content="Sessions de breathwork, baño de sonido y presencia en Valencia. Acompaño procesos de reconexión interior con sonido, energía y respiración consciente.">
 <meta property="og:image" content="https://ramperis.com/img/ram-peris-facilitador-presencia-bienestar.webp">
 <meta property="og:url" content="https://ramperis.com/en/">
 <meta name="twitter:card" content="summary_large_image">
@@ -51,130 +305,233 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <nav id="nav" class="nav-light">
   <a href="/en/" class="nav-logo">
-    <img src="/img/logo-oscuro.webp" alt="Ram Peris" class="logo-oscuro">
-    <img src="/img/logo-claro.webp" alt="Ram Peris" class="logo-claro">
+    <img src="/img/logo-oscuro.webp" alt="Ram Peris" class="logo-oscuro" width="800" height="172" loading="lazy">
+    <img src="/img/logo-claro.webp" alt="Ram Peris" class="logo-claro" width="800" height="172" loading="lazy">
   </a>
   <ul class="nav-links">
     <li class="nav-dropdown">
       <a href="/en/sessions/">Sessions</a>
       <div class="nav-dropdown-menu">
         <a href="/en/sound-bath/">Sound Bath</a>
-        <a href="/en/gong-bath/">Gong Bath</a>
+        <a href="/en/gong-bath/">Baño de gong</a>
         <a href="/en/breathwork/">Breathwork</a>
         <a href="/en/vibrational-massage/">Vibrational Massage</a>
         <a href="/en/mens-circles/">Men's Circles</a>
+
       </div>
     </li>
-    <li><a href="/en/about/">About</a></li>
+    <li><a href="/en/about/">About me</a></li>
     <li><a href="/en/events/">Events</a></li>
     <li><a href="/en/corporate/">Corporate</a></li>
     <li><a href="/blog">Blog</a></li>
     <li><a href="/en/contact/" class="nav-cta">Contact</a></li>
     <div class="lang-switcher">
-      <a href="/" class="lang-btn">🇪🇸</a>
-      <a href="/en/" class="lang-btn active">🇬🇧</a>
-    </div>
+  <a href="/" class="lang-btn">🇪🇸</a>
+  <a href="/en/" class="lang-btn active">🇬🇧</a>
+</div>
   </ul>
-  <button class="nav-hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
 </nav>
 <main>
-<section class="hero">
-  <div class="hero-bg" style="background-image: url('/img/ram-peris-facilitador-presencia-bienestar.webp');"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <span class="section-label">Breathwork · Sound · Valencia</span>
-    <h1 class="hero-h1">Your body<br>already knows<br>the way.</h1>
-    <p class="hero-sub">Breathwork and sound bath sessions to release tension, reconnect and return to yourself.</p>
-    <div class="hero-ctas">
-      <a href="/en/sessions/" class="btn-primario">See sessions</a>
-      <a href="https://wa.me/34641654863" class="btn-wa btn-wa-hero" target="_blank" rel="noopener">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Book a session
-      </a>
+
+<!-- HERO HOME -->
+<section class="hero-home" style="padding-top:64px">
+  <div class="hero-home-content">
+    <span class="section-label">sonido · respiración · presencia</span>
+    <h1 class="hero-home-h1">Breathwork y<br>baños de sonido<br>en Valencia</h1>
+    <p class="hero-home-sub">Sessions para calmar la mente, soltar lo que pesa y volver a tu centro. Sin poses. Sin atajos.</p>
+    <div class="hero-home-actions">
+      <a href="/en/sessions/" class="btn-primario" style="margin-top:0">Ver sesiones</a>
+      <a href="#agenda" class="btn-hero-sec">Upcoming dates →</a>
     </div>
   </div>
-</section>
-
-<section class="seccion seccion-arena">
-  <div class="seccion-header fade-up">
-    <span class="section-label">Sessions</span>
-    <h2>What we can explore together.</h2>
-    <p class="lead">Each session is an invitation. The body responds to what it needs.</p>
-  </div>
-  <div class="items-grid" style="--cols:2">
-    <a href="/en/sound-bath/" class="item-card item-card-link fade-up">
-      <div class="item-dot"></div>
-      <div>
-        <span class="item-titulo">Sound Bath</span>
-        <p class="item-texto">Tibetan bowls, koshi, ocean drum. Lie down, close your eyes, let the sound do what words cannot.</p>
-      </div>
-    </a>
-    <a href="/en/breathwork/" class="item-card item-card-link fade-up">
-      <div class="item-dot"></div>
-      <div>
-        <span class="item-titulo">Breathwork</span>
-        <p class="item-texto">Conscious breathing to release accumulated tension and access states that thinking alone cannot reach.</p>
-      </div>
-    </a>
-    <a href="/en/vibrational-massage/" class="item-card item-card-link fade-up">
-      <div class="item-dot"></div>
-      <div>
-        <span class="item-titulo">Vibrational Massage</span>
-        <p class="item-texto">Instruments directly on the body. Deeper, more physical, more direct than a sound bath.</p>
-      </div>
-    </a>
-    <a href="/en/mens-circles/" class="item-card item-card-link fade-up">
-      <div class="item-dot"></div>
-      <div>
-        <span class="item-titulo">Men's Circles</span>
-        <p class="item-texto">A space to speak honestly, without performance, with other men who are asking similar questions.</p>
-      </div>
-    </a>
-  </div>
-  <div style="text-align:center;margin-top:40px">
-    <a href="/en/sessions/" class="btn-secundario">All sessions</a>
+  <div class="hero-home-image">
+    <img src="/img/ram-peris-facilitador-exterior-valencia.webp" srcset="img/ram-peris-facilitador-exterior-valencia-480w.webp 480w, img/ram-peris-facilitador-exterior-valencia-800w.webp 800w, img/ram-peris-facilitador-exterior-valencia.webp 1200w" sizes="(max-width: 900px) 100vw, 50vw" alt="Ram Peris - Facilitador de breathwork y baños de sonido en Valencia" width="1200" height="800" fetchpriority="high" loading="eager">
   </div>
 </section>
 
+<!-- BIO -->
+<section class="seccion seccion-arena-oscura dos-col">
+  <div class="dos-col-img fade-up"><img src="/img/ram-peris-facilitador-presencia-bienestar.webp" alt="Ram Peris, facilitador de breathwork y bienestar en Valencia" width="900" height="600" loading="lazy"></div>
+  <div class="dos-col-texto fade-up">
+    <span class="section-label">About me</span>
+    <h2>Sessions para volver al equilibrio.</h2>
+    <p>Durante años viví desconectado de mi cuerpo y de mi mismo. Ese camino de búsqueda me llevó al sonido, la presencia y la escucha profunda.</p>
+    <p>Hoy acompaño a personas que, como yo, están en un momento de cambio. Trabajo con sonido y respiración para liberar tensión y reconectar con tu presencia.</p>
+    <a href="/en/about/" class="btn-primario" style="margin-top:8px">Conoce más sobre mí →</a>
+  </div>
+</section>
+
+<!-- SESIONES -->
 <section class="seccion seccion-oscura">
   <div class="seccion-header fade-up">
-    <span class="section-label">Upcoming events</span>
-    <h2>Next dates.</h2>
+    <span class="section-label">Sessions</span>
+    <h2>Cuatro formas de volver a ti.</h2>
+    <p class="lead">Elige la que necesitas ahora.</p>
   </div>
-  <div id="eventos-home" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;max-width:900px;margin:0 auto 32px"></div>
-  <div style="text-align:center;margin-top:8px">
-    <a href="/en/events/" class="btn-secundario">View all events</a>
+  <div class="sesiones-grid">
+    <a href="/en/sound-bath/" class="sesion-card fade-up">
+      <div class="sesion-card-img-wrap"><img src="/img/bano-sonido-grupo-gong-sesion-estudio.webp" alt="Sound Bath grupal con gong en Valencia" class="sesion-card-img" style="object-position:center 80%" width="4032" height="2268" loading="lazy"></div>
+      <div class="sesion-card-body">
+        <h3>Sound Bath</h3>
+        <p class="sesion-desc">Relajación profunda, vibración sanadora, presencia. Gong, cuencos y armónicos para calmar el sistema nervioso.</p>
+        <span class="sesion-link">Saber más →</span>
+      </div>
+    </a>
+    <a href="/en/breathwork/" class="sesion-card fade-up">
+      <div class="sesion-card-img-wrap"><img src="/img/ram-peris-breathwork-sesion-valencia.webp" alt="Sesión de breathwork en Valencia con Ram Peris" class="sesion-card-img" width="900" height="600" loading="lazy"></div>
+      <div class="sesion-card-body">
+        <h3>Breathwork</h3>
+        <p class="sesion-desc">Respiración consciente para liberar tensión, claridad mental y desbloqueo emocional.</p>
+        <span class="sesion-link">Saber más →</span>
+      </div>
+    </a>
+    <a href="/en/vibrational-massage/" class="sesion-card fade-up">
+      <div class="sesion-card-img-wrap"><img src="/img/bano-sonido-sesion-oscura-gong-valencia.webp" alt="Vibrational Massage en Valencia" class="sesion-card-img" style="object-position:center 20%" width="6024" height="4024" loading="lazy"></div>
+      <div class="sesion-card-body">
+        <h3>Vibrational Massage</h3>
+        <p class="sesion-desc">Tu cuerpo libera lo que la mente no puede.</p>
+        <span class="sesion-link">Saber más →</span>
+      </div>
+    </a>
+    <a href="/en/mens-circles/" class="sesion-card fade-up">
+      <div class="sesion-card-img-wrap"><img src="/img/circulo-hombres-grupo-abrazo-conexion.webp" alt="Círculo de hombres en Valencia con Ram Peris" class="sesion-card-img" width="1080" height="720" loading="lazy"></div>
+      <div class="sesion-card-body">
+        <h3>Men's Circles</h3>
+        <p class="sesion-desc">Un espacio para bajar la máscara, hablar verdad y caminar acompañado. Presencia, escucha y tribu.</p>
+        <span class="sesion-link">Saber más →</span>
+      </div>
+    </a>
   </div>
 </section>
 
-<section class="seccion seccion-arena">
-  <div class="dos-col">
-    <div class="dos-col-img fade-up">
-      <img src="/img/ram-peris-facilitador-presencia-bienestar.webp" alt="Ram Peris, wellness facilitator in Valencia" style="border-radius:16px">
+<!-- TESTIMONIOS -->
+<section class="seccion seccion-arena-oscura">
+  <div class="testimonios-header fade-up">
+    <div class="seccion-header" style="margin-bottom:0">
+      <span class="section-label">Testimonios</span>
+      <h2>Así lo viven.</h2>
     </div>
-    <div class="dos-col-texto fade-up">
-      <span class="section-label">About me</span>
-      <h2>I arrived here because I needed it.</h2>
-      <p>I'm Ram. I facilitate breathwork, sound bath and men's circles in Valencia. I didn't start from vocation — I started from need. I arrived at these tools when I ran out of other options, and I stayed when I saw that they worked.</p>
-      <p>Now I share them with people who, like me, are looking for something they can't quite name but know they need.</p>
-      <a href="/en/about/" class="btn-primario">My story</a>
+    <div class="reviews-rating-block">
+      <div class="rating-score">
+        <span class="rating-number">5,0</span>
+        <div class="rating-stars-big">
+          <span class="star-big">★</span><span class="star-big">★</span><span class="star-big">★</span><span class="star-big">★</span><span class="star-big">★</span>
+        </div>
+      </div>
+      <div class="rating-meta">
+        <svg width="16" height="16" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+        <span class="google-logo-small">Google</span>
+      </div>
+    </div>
+  </div>
+  <div class="testimonios-wrap">
+    <div class="testimonios-track">
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#4285F4;">F</div><div class="review-author-info"><p class="review-author-name">Florencia Borrilli</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 semanas</span></div><p class="review-text">La sesión con Ram estuvo hermosa. El transmitió sus conocimientos y su profundidad de una forma muy simple y cercana. Y el sonido del gong fue algo maravilloso. Muy recomendable la experiencia para frenar un poco el ruido externo y navegar dentro de nuestra aguita interna.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#34A853;">B</div><div class="review-author-info"><p class="review-author-name">Belen Rivas</p><p class="review-author-meta">13 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">La sesión de baño de sonido ha sido una gran experiencia que recomiendo mucho. Ramón crea un ambiente cálido y de confianza, lo que facilita relajarse y conectarse con uno mismo. Una gran forma de cerrar la semana.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#EA4335;">C</div><div class="review-author-info"><p class="review-author-name">Carlos Torres</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 2 meses</span></div><p class="review-text">Fue increíble como conecta con los instrumentos y te transforman las vibraciones.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#FBBC04;color:#202124;">L</div><div class="review-author-info"><p class="review-author-name">Leydi Basulto</p><p class="review-author-meta">Local Guide · 18 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 meses</span></div><p class="review-text">Fui a una sesión de baño sonoro sin saber muy bien qué esperar y salí completamente relajada. Una experiencia muy especial que recomiendo a todo el mundo.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#4285F4;">G</div><div class="review-author-info"><p class="review-author-name">Gema Sorli</p><p class="review-author-meta">4 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 2 semanas</span></div><p class="review-text">Ram guió una sesión muy muy completa y preparada con mucho amor.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#00897B;">C</div><div class="review-author-info"><p class="review-author-name">Camila Cinelli</p><p class="review-author-meta">Local Guide · 17 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 5 semanas</span></div><p class="review-text">He asistido a una sesion de Breathwork y Sound Bath y ha estado increible. La energia de Ram durante toda la sesion me ha hecho sentir muy bien. Gracias!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#3F51B5;">J</div><div class="review-author-info"><p class="review-author-name">Janina Cremer</p><p class="review-author-meta">1 reseña en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 10 días</span></div><p class="review-text">Me gustó mucho la sesión. El ambiente era muy acogedor. La parte de breathwork fue interesante y el baño de sonido, con diferentes instrumentos como el handpan, resultó muy relajante. Lo disfruté mucho y sin duda lo recomiendo para desconectar del estrés diario.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#F4511E;">F</div><div class="review-author-info"><p class="review-author-name">Fran Lujan</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 4 meses</span></div><p class="review-text">Las sesiones de Ram son exelentes. La sesion de breathwork estuvo guiada de manera profesional y el baño sonoro de gong fue demasiado relajante.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#00897B;">I</div><div class="review-author-info"><p class="review-author-name">Ibticem Lahmar</p><p class="review-author-meta">Local Guide · 30 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 6 días</span></div><p class="review-text">Hicimos esta experiencia en familia, con mi marido y mi hija, y superó todas nuestras expectativas. Fue una experiencia sensorial inolvidable, llena de belleza, serenidad y emociones. Meditar sobre una tabla de paddle surf en el puerto de Valencia al atardecer, acompañado por la brisa marina y las vibraciones de los cuencos tibetanos, el gong y el handpan, fue algo realmente mágico. Ram es un alma hermosa, auténtica y generosa, que transmite una paz increíble. Su acompañamiento hizo que la experiencia fuera aún más especial. Todo fue perfecto de principio a fin. Nos llevamos un recuerdo maravilloso y, sin duda, volveremos a repetir. ¡Gracias, Ram!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#8E24AA;">S</div><div class="review-author-info"><p class="review-author-name">Sole Villanueva</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 semana</span></div><p class="review-text">Una experiencia increíble y súper recomendable. Asistí a un baño de sonido guiado por Ram y superó totalmente mis expectativas. Desde el primer momento crea un ambiente de paz, respeto y serenidad que te permite desconectar del estrés diario casi al instante. Su dominio de los instrumentos y su sensibilidad como guía son maravillosos. Sales de la sesión con una sensación de calma profunda, la mente despejada y el cuerpo completamente relajado. Atento los días posteriores. Sin duda, lo recordaré y repetiré. ¡Gracias, Ram!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#D81B60;">B</div><div class="review-author-info"><p class="review-author-name">Brunela Coratolo</p><p class="review-author-meta">4 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 semana</span></div><p class="review-text">Gran experiencia! Recomiendo muchísimo animarse a conectar con el poder transformador del sonido flotando en el mar. La calidez y dedicación de quienes ofrecen este servicio sumado a la posibilidad de compartir con otras personas una experiencia nueva hacen que sea un momento inolvidable.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#F57C00;">A</div><div class="review-author-info"><p class="review-author-name">Alba Diaz</p><p class="review-author-meta">Local Guide · 19 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 semanas</span></div><p class="review-text">Ayer tuve la oportunidad de vivir una sesión de sonoterapia y respiración sobre tablas de paddle surf, y solo puedo decir: gracias. Gracias a Ram por hacerlo posible y por crear un espacio tan especial. Fue una experiencia preciosa que invita a conectar contigo mismo, a estar presente y a escuchar lo que llevas dentro. Más allá de buscar un resultado concreto, se trata de abrirte a tus emociones y dejar que todo fluya. En mi caso, salí con una sensación profunda de calma y tranquilidad, como si algo por dentro se hubiera ordenado. Sin duda, una experiencia muy sanadora que recomiendo a cualquiera que quiera regalarse un momento de conexión y bienestar.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#C2185B;">A</div><div class="review-author-info"><p class="review-author-name">Ana Azuaje</p><p class="review-author-meta">6 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 semanas</span></div><p class="review-text">Excelente experiencia!!! Ampliamente recomendada. Gracias mil Ram!! La pasé súper !!!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#1E88E5;">C</div><div class="review-author-info"><p class="review-author-name">Cristina Durán Delgado</p><p class="review-author-meta">Local Guide · 16 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 4 semanas</span></div><p class="review-text">He realizado una sesión de breathwork y baño de sonido con Ram en pareja y nos ha encantado! Ha sido súper relajante, y nos ha ayudado mucho a equilibrar nuestra energía y relajarnos después de unos días de mucho movimiento. Ram es encantador y la experiencia es maravillosa. Si estás en Valencia tienes que probarlo!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#43A047;">R</div><div class="review-author-info"><p class="review-author-name">Raluca Andreea Banica</p><p class="review-author-meta">1 reseña en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Great experience! Love the respiración exercises and the sound bath, RAM is wonderful, we had a lovely time! Highly reccomend the experience to share it with friends and love ones! Works great as a gift surprise as well as i did to my 2 friends and they love it!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#6D4C41;">A</div><div class="review-author-info"><p class="review-author-name">Andreina Vieira</p><p class="review-author-meta">10 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">El pasado viernes 26 de junio tuve la inmensa fortuna de participar en una sesión de breathwork y baño de sonido con Ram, en el maravilloso espacio de Casa Lenta. Nunca hay dos experiencias iguales. Aunque ya había vivido este tipo de terapias anteriormente, cada una tiene su propia magia. Cada persona mueve una energía distinta, y también lo hacen los instrumentos y la intención con la que son tocados. Cuando reservé no tenía expectativas; simplemente quería dejarme sorprender. Llegué con el corazón un poco pesado por todo lo que está ocurriendo en mi país, Venezuela, y estar allí fue exactamente lo que necesitaba. Durante ese par de horas pude respirar, soltar, sentir y volver a mí. Gracias, Ram, por compartir tu don con tanta presencia, sensibilidad y respeto. Ojalá sigas llevando esta medicina, a través de tu música y tus instrumentos, a todas las personas que la necesiten. Ha sido una experiencia profundamente hermosa y recomendable. Sin duda deseando repetir.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#EF6C00;">F</div><div class="review-author-info"><p class="review-author-name">Fernando Moya</p><p class="review-author-meta">Local Guide · 23 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Una experiencia muy positiva. En todo momento pendiente de nuestras dudas y la sesión fue sanadora y relajante.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#5E35B1;">A</div><div class="review-author-info"><p class="review-author-name">Ania Skorek</p><p class="review-author-meta">Local Guide · 13 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">What an incredible experience … it's very difficult to describe with words - you'll just have to live it yourself</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#00ACC1;">C</div><div class="review-author-info"><p class="review-author-name">Clara Perez Miranda</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Una experiencia que repetiría sin duda. Conectar de esa manera contigo mismo en el agua y con los sonidos tan bonitos, es algo que no dudaría en volver a hacer.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#7CB342;">M</div><div class="review-author-info"><p class="review-author-name">Mae</p><p class="review-author-meta">Local Guide · 103 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">He tenido la oportunidad de conocer a Ram por un taller de baño sonoro y ya estoy mirando que otros talleres imparte para repetir. Es una persona encantadora y que transmite mucha paz y tranquilidad y ya con su música genera un ambiente que te hace estar relajarte. Gracias por todo esto.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#3949AB;">J</div><div class="review-author-info"><p class="review-author-name">Jorge Muñoz</p><p class="review-author-meta">Local Guide · 27 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Si quieres hacer un mini retiro de 2 horas está experiencia te llenará por completo. Respira y nota la diferencia entre cómo está tu mente antes y DESPUÉS. PARA REPETIRLO Gracias Ramón</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#4285F4;">F</div><div class="review-author-info"><p class="review-author-name">Florencia Borrilli</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 semanas</span></div><p class="review-text">La sesión con Ram estuvo hermosa. El transmitió sus conocimientos y su profundidad de una forma muy simple y cercana. Y el sonido del gong fue algo maravilloso. Muy recomendable la experiencia para frenar un poco el ruido externo y navegar dentro de nuestra aguita interna.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#34A853;">B</div><div class="review-author-info"><p class="review-author-name">Belen Rivas</p><p class="review-author-meta">13 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">La sesión de baño de sonido ha sido una gran experiencia que recomiendo mucho. Ramón crea un ambiente cálido y de confianza, lo que facilita relajarse y conectarse con uno mismo. Una gran forma de cerrar la semana.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#EA4335;">C</div><div class="review-author-info"><p class="review-author-name">Carlos Torres</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 2 meses</span></div><p class="review-text">Fue increíble como conecta con los instrumentos y te transforman las vibraciones.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#FBBC04;color:#202124;">L</div><div class="review-author-info"><p class="review-author-name">Leydi Basulto</p><p class="review-author-meta">Local Guide · 18 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 meses</span></div><p class="review-text">Fui a una sesión de baño sonoro sin saber muy bien qué esperar y salí completamente relajada. Una experiencia muy especial que recomiendo a todo el mundo.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#4285F4;">G</div><div class="review-author-info"><p class="review-author-name">Gema Sorli</p><p class="review-author-meta">4 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 2 semanas</span></div><p class="review-text">Ram guió una sesión muy muy completa y preparada con mucho amor.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#00897B;">C</div><div class="review-author-info"><p class="review-author-name">Camila Cinelli</p><p class="review-author-meta">Local Guide · 17 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 5 semanas</span></div><p class="review-text">He asistido a una sesion de Breathwork y Sound Bath y ha estado increible. La energia de Ram durante toda la sesion me ha hecho sentir muy bien. Gracias!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#3F51B5;">J</div><div class="review-author-info"><p class="review-author-name">Janina Cremer</p><p class="review-author-meta">1 reseña en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 10 días</span></div><p class="review-text">Me gustó mucho la sesión. El ambiente era muy acogedor. La parte de breathwork fue interesante y el baño de sonido, con diferentes instrumentos como el handpan, resultó muy relajante. Lo disfruté mucho y sin duda lo recomiendo para desconectar del estrés diario.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#F4511E;">F</div><div class="review-author-info"><p class="review-author-name">Fran Lujan</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 4 meses</span></div><p class="review-text">Las sesiones de Ram son exelentes. La sesion de breathwork estuvo guiada de manera profesional y el baño sonoro de gong fue demasiado relajante.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#00897B;">I</div><div class="review-author-info"><p class="review-author-name">Ibticem Lahmar</p><p class="review-author-meta">Local Guide · 30 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 6 días</span></div><p class="review-text">Hicimos esta experiencia en familia, con mi marido y mi hija, y superó todas nuestras expectativas. Fue una experiencia sensorial inolvidable, llena de belleza, serenidad y emociones. Meditar sobre una tabla de paddle surf en el puerto de Valencia al atardecer, acompañado por la brisa marina y las vibraciones de los cuencos tibetanos, el gong y el handpan, fue algo realmente mágico. Ram es un alma hermosa, auténtica y generosa, que transmite una paz increíble. Su acompañamiento hizo que la experiencia fuera aún más especial. Todo fue perfecto de principio a fin. Nos llevamos un recuerdo maravilloso y, sin duda, volveremos a repetir. ¡Gracias, Ram!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#8E24AA;">S</div><div class="review-author-info"><p class="review-author-name">Sole Villanueva</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 semana</span></div><p class="review-text">Una experiencia increíble y súper recomendable. Asistí a un baño de sonido guiado por Ram y superó totalmente mis expectativas. Desde el primer momento crea un ambiente de paz, respeto y serenidad que te permite desconectar del estrés diario casi al instante. Su dominio de los instrumentos y su sensibilidad como guía son maravillosos. Sales de la sesión con una sensación de calma profunda, la mente despejada y el cuerpo completamente relajado. Atento los días posteriores. Sin duda, lo recordaré y repetiré. ¡Gracias, Ram!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#D81B60;">B</div><div class="review-author-info"><p class="review-author-name">Brunela Coratolo</p><p class="review-author-meta">4 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 semana</span></div><p class="review-text">Gran experiencia! Recomiendo muchísimo animarse a conectar con el poder transformador del sonido flotando en el mar. La calidez y dedicación de quienes ofrecen este servicio sumado a la posibilidad de compartir con otras personas una experiencia nueva hacen que sea un momento inolvidable.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#F57C00;">A</div><div class="review-author-info"><p class="review-author-name">Alba Diaz</p><p class="review-author-meta">Local Guide · 19 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 semanas</span></div><p class="review-text">Ayer tuve la oportunidad de vivir una sesión de sonoterapia y respiración sobre tablas de paddle surf, y solo puedo decir: gracias. Gracias a Ram por hacerlo posible y por crear un espacio tan especial. Fue una experiencia preciosa que invita a conectar contigo mismo, a estar presente y a escuchar lo que llevas dentro. Más allá de buscar un resultado concreto, se trata de abrirte a tus emociones y dejar que todo fluya. En mi caso, salí con una sensación profunda de calma y tranquilidad, como si algo por dentro se hubiera ordenado. Sin duda, una experiencia muy sanadora que recomiendo a cualquiera que quiera regalarse un momento de conexión y bienestar.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#C2185B;">A</div><div class="review-author-info"><p class="review-author-name">Ana Azuaje</p><p class="review-author-meta">6 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 3 semanas</span></div><p class="review-text">Excelente experiencia!!! Ampliamente recomendada. Gracias mil Ram!! La pasé súper !!!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#1E88E5;">C</div><div class="review-author-info"><p class="review-author-name">Cristina Durán Delgado</p><p class="review-author-meta">Local Guide · 16 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 4 semanas</span></div><p class="review-text">He realizado una sesión de breathwork y baño de sonido con Ram en pareja y nos ha encantado! Ha sido súper relajante, y nos ha ayudado mucho a equilibrar nuestra energía y relajarnos después de unos días de mucho movimiento. Ram es encantador y la experiencia es maravillosa. Si estás en Valencia tienes que probarlo!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#43A047;">R</div><div class="review-author-info"><p class="review-author-name">Raluca Andreea Banica</p><p class="review-author-meta">1 reseña en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Great experience! Love the respiración exercises and the sound bath, RAM is wonderful, we had a lovely time! Highly reccomend the experience to share it with friends and love ones! Works great as a gift surprise as well as i did to my 2 friends and they love it!</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#6D4C41;">A</div><div class="review-author-info"><p class="review-author-name">Andreina Vieira</p><p class="review-author-meta">10 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">El pasado viernes 26 de junio tuve la inmensa fortuna de participar en una sesión de breathwork y baño de sonido con Ram, en el maravilloso espacio de Casa Lenta. Nunca hay dos experiencias iguales. Aunque ya había vivido este tipo de terapias anteriormente, cada una tiene su propia magia. Cada persona mueve una energía distinta, y también lo hacen los instrumentos y la intención con la que son tocados. Cuando reservé no tenía expectativas; simplemente quería dejarme sorprender. Llegué con el corazón un poco pesado por todo lo que está ocurriendo en mi país, Venezuela, y estar allí fue exactamente lo que necesitaba. Durante ese par de horas pude respirar, soltar, sentir y volver a mí. Gracias, Ram, por compartir tu don con tanta presencia, sensibilidad y respeto. Ojalá sigas llevando esta medicina, a través de tu música y tus instrumentos, a todas las personas que la necesiten. Ha sido una experiencia profundamente hermosa y recomendable. Sin duda deseando repetir.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#EF6C00;">F</div><div class="review-author-info"><p class="review-author-name">Fernando Moya</p><p class="review-author-meta">Local Guide · 23 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Una experiencia muy positiva. En todo momento pendiente de nuestras dudas y la sesión fue sanadora y relajante.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#5E35B1;">A</div><div class="review-author-info"><p class="review-author-name">Ania Skorek</p><p class="review-author-meta">Local Guide · 13 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">What an incredible experience … it's very difficult to describe with words - you'll just have to live it yourself</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#00ACC1;">C</div><div class="review-author-info"><p class="review-author-name">Clara Perez Miranda</p><p class="review-author-meta">3 reviews en Google</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Una experiencia que repetiría sin duda. Conectar de esa manera contigo mismo en el agua y con los sonidos tan bonitos, es algo que no dudaría en volver a hacer.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#7CB342;">M</div><div class="review-author-info"><p class="review-author-name">Mae</p><p class="review-author-meta">Local Guide · 103 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">He tenido la oportunidad de conocer a Ram por un taller de baño sonoro y ya estoy mirando que otros talleres imparte para repetir. Es una persona encantadora y que transmite mucha paz y tranquilidad y ya con su música genera un ambiente que te hace estar relajarte. Gracias por todo esto.</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar" style="background:#3949AB;">J</div><div class="review-author-info"><p class="review-author-name">Jorge Muñoz</p><p class="review-author-meta">Local Guide · 27 reviews</p></div><div class="review-google-logo"><svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div></div><div class="review-stars-row"><div class="review-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div><span class="review-date">Hace 1 mes</span></div><p class="review-text">Si quieres hacer un mini retiro de 2 horas está experiencia te llenará por completo. Respira y nota la diferencia entre cómo está tu mente antes y DESPUÉS. PARA REPETIRLO Gracias Ramón</p><div class="review-footer"><span class="review-helpful">¿Útil?</span><span class="review-source"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#70757a"/></svg>Google Maps</span></div></div>
     </div>
   </div>
 </section>
 
+<!-- AGENDA -->
+<section class="seccion seccion-arena" id="agenda" style="padding: 96px 8vw;">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;flex-wrap:wrap;gap:20px" class="fade-up">
+    <div class="seccion-header" style="margin-bottom:0">
+      <span class="section-label">Upcoming dates</span>
+      <h2>¿Dónde encontrarme?</h2>
+      <p style="font-size:15px;color:var(--texto-secundario);margin-top:8px;font-weight:400">Sessions presenciales en Valencia y encuentros puntuales.</p>
+    </div>
+  </div>
+  <div class="eventos-lista" id="eventos-home"></div>
+  <div style="margin-top:28px;text-align:center">
+    <a href="/en/events/" style="display:inline-block;font-size:14px;font-weight:600;color:var(--verde-oliva);border:1.5px solid var(--verde-oliva);padding:10px 24px;border-radius:100px;text-decoration:none;transition:background 0.2s,color 0.2s" onmouseover="this.style.background='var(--verde-oliva)';this.style.color='var(--texto-claro)'" onmouseout="this.style.background='';this.style.color='var(--verde-oliva)'">Ver agenda completa →</a>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="ig-section">
+  <div class="ig-inner">
+    <div class="ig-header">
+      <div>
+        <p class="ig-label">Sígueme en Instagram</p>
+        <h2 class="ig-title">Lo que no cabe <span>en una sesión.</span></h2>
+      </div>
+      <a href="https://instagram.com/ram_peris" target="_blank" rel="noopener" class="ig-cta">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        @ram_peris
+      </a>
+    </div>
+    <div class="ig-divider"></div>
+    <div class="ig-widget-wrap">
+      <div class="ig-placeholder" id="ig-placeholder">
+        <div class="ig-placeholder-item"></div>
+        <div class="ig-placeholder-item"></div>
+        <div class="ig-placeholder-item"></div>
+        <div class="ig-placeholder-item"></div>
+        <div class="ig-placeholder-item"></div>
+        <div class="ig-placeholder-item"></div>
+      </div>
+      <behold-widget feed-id="3TORikDglatEXG4CAj42"></behold-widget>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
 <section class="cta-final">
   <span class="section-label">Book</span>
-  <h2>Ready to begin?</h2>
-  <p>Message me and we'll talk about what you're looking for. No commitments, no prior experience needed.</p>
+  <h2>Hablemos.</h2>
+  <p>Si es el momento, escríbeme. Sin compromiso.</p>
   <a href="https://wa.me/34641654863" class="btn-wa" target="_blank" rel="noopener">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Message on WhatsApp
   </a>
-</section>
-</main>
+</section></main>
 <footer>
   <div class="footer-grid">
     <div>
-      <a href="/en/" class="footer-logo"><img src="/img/logo-claro.webp" alt="Ram Peris"></a>
-      <p class="footer-desc">Wellness facilitator.</p>
+      <a href="/en/" class="footer-logo">
+        <img src="/img/logo-claro.webp" alt="Ram Peris" width="800" height="172" loading="lazy">
+      </a>
+      <p class="footer-desc">Facilitador de bienestar.</p>
       <div class="footer-social footer-social-inline">
         <a href="https://instagram.com/ram_peris" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
         <a href="https://tiktok.com/@ram_peris" target="_blank" rel="noopener" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.73a4.85 4.85 0 01-1.01-.04z"/></svg></a>
@@ -191,9 +548,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
     </div>
     <div class="footer-col">
-      <p class="footer-col-title">Navigate</p>
+      <p class="footer-col-title">Navegar</p>
       <ul>
-        <li><a href="/en/about/">About</a></li>
+        <li><a href="/en/about/">About me</a></li>
         <li><a href="/en/events/">Events</a></li>
         <li><a href="/blog">Blog</a></li>
         <li><a href="/en/contact/">Contact</a></li>
@@ -201,24 +558,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="footer-col footer-col-redes">
       <p class="footer-col-title">Newsletter</p>
-      <p class="footer-newsletter-text">New articles, straight to your inbox. No spam.</p>
+      <p class="footer-newsletter-text">Nuevos artículos, directo al correo. Sin spam.</p>
       <form class="footer-newsletter-form">
-        <input type="email" placeholder="your@email.com" required>
-        <button type="submit">Subscribe</button>
+        <input type="email" placeholder="tu@email.com" required>
+        <button type="submit">Suscribirme</button>
       </form>
     </div>
   </div>
+    
   <div class="footer-bottom">
     <span>© <span class="ano-actual"></span> Ram Peris</span>
     <div class="footer-legal">
       <a href="/aviso-legal">Legal notice</a>
-      <a href="/privacidad">Privacy</a>
+      <a href="/privacidad">Privacidad</a>
       <a href="/cookies">Cookies</a>
     </div>
     <span>hola@ramperis.com</span>
   </div>
 </footer>
 <script src="/js/main.js"></script>
+<script>
+  (function() {
+    var widgetWrap = document.querySelector('.ig-widget-wrap');
+    if (!widgetWrap) return;
+
+    function loadBeholdWidget() {
+      var script = document.createElement('script');
+      script.type = 'module';
+      script.src = 'https://w.behold.so/widget.js';
+      document.body.appendChild(script);
+      setTimeout(function() {
+        var placeholder = document.getElementById('ig-placeholder');
+        if (placeholder) placeholder.style.display = 'none';
+      }, 800);
+    }
+
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          loadBeholdWidget();
+          observer.disconnect();
+        }
+      });
+    }, { rootMargin: '200px' });
+
+    observer.observe(widgetWrap);
+  })();
+</script>
 <script src="/js/cookie-banner.js"></script>
 </body>
 </html>
+
