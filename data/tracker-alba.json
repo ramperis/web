@@ -218,7 +218,8 @@
     },
     "2026-12-04": {
       "done": [
-        "limpiar"
+        "limpiar",
+        "leer"
       ]
     }
   }
