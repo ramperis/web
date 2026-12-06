@@ -244,11 +244,11 @@
       "done": [
         "leer",
         "limpiar",
-        "editar",
         "gracias",
         "hablarme",
         "arreglarme",
-        "ingles"
+        "ingles",
+        "grabar"
       ]
     }
   }
