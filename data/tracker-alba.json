@@ -244,7 +244,9 @@
       "done": [
         "leer",
         "limpiar",
-        "grabar"
+        "grabar",
+        "editar",
+        "gracias"
       ]
     }
   }
