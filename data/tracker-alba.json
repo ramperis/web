@@ -257,7 +257,8 @@
         "llamada",
         "leer",
         "cantar",
-        "grabar"
+        "grabar",
+        "limpiar"
       ]
     }
   }
