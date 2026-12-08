@@ -186,9 +186,10 @@ nav.nav-light:not(.scrolled) .nav-cta { color: var(--texto-claro) !important; }
 
 /* ── LANG SWITCHER ── */
 .lang-switcher { display: flex; align-items: center; gap: 4px; margin-left: 16px; }
-.lang-btn { font-size: 20px; opacity: 0.5; text-decoration: none; transition: opacity 0.2s; line-height: 1; }
+.lang-btn { display: inline-flex; align-items: center; opacity: 0.5; text-decoration: none; transition: opacity 0.2s; line-height: 1; }
 .lang-btn:hover { opacity: 0.8; }
 .lang-btn.active { opacity: 1; }
+.lang-btn img { width: 24px; height: 18px; border-radius: 2px; display: block; }
 
 .nav-hamburger {
   display: none;
