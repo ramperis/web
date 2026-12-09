@@ -275,7 +275,8 @@
     },
     "2026-12-09": {
       "done": [
-        "limpiar"
+        "limpiar",
+        "llamada"
       ]
     }
   }
