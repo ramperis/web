@@ -279,7 +279,10 @@
     },
     "2026-12-10": {
       "done": [
-        "editar"
+        "editar",
+        "publicar",
+        "desarrollar",
+        "ejercicio"
       ]
     }
   }
