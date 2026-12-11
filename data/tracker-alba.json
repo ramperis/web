@@ -301,7 +301,8 @@
     },
     "2026-12-11": {
       "done": [
-        "limpiar"
+        "limpiar",
+        "leer"
       ]
     }
   }
