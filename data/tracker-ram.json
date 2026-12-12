@@ -297,6 +297,11 @@
         "cantar",
         "editar"
       ]
+    },
+    "2026-12-12": {
+      "done": [
+        "publicar"
+      ]
     }
   }
 }
