@@ -328,7 +328,8 @@
         "hablarme",
         "cantar",
         "bailar",
-        "no_videojuegos"
+        "no_videojuegos",
+        "editar"
       ]
     }
   }
