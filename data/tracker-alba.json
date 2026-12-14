@@ -331,6 +331,11 @@
         "no_videojuegos",
         "editar"
       ]
+    },
+    "2026-12-14": {
+      "done": [
+        "limpiar"
+      ]
     }
   }
 }
