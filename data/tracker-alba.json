@@ -371,7 +371,8 @@
       "done": [
         "limpiar",
         "leer",
-        "editar"
+        "editar",
+        "publicar2"
       ]
     }
   }
