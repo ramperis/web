@@ -372,7 +372,8 @@
         "limpiar",
         "leer",
         "editar",
-        "publicar2"
+        "publicar2",
+        "llamada"
       ]
     }
   }
