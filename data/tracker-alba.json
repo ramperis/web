@@ -393,7 +393,8 @@
       "done": [
         "editar",
         "publicar2",
-        "leer"
+        "leer",
+        "limpiar"
       ]
     }
   }
