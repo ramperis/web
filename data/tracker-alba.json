@@ -392,7 +392,8 @@
     "2026-12-19": {
       "done": [
         "editar",
-        "publicar2"
+        "publicar2",
+        "leer"
       ]
     }
   }
