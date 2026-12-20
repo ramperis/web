@@ -406,7 +406,8 @@
         "publicar2",
         "leer",
         "limpiar",
-        "tronki"
+        "tronki",
+        "grabar"
       ]
     }
   }
