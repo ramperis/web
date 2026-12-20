@@ -381,7 +381,9 @@
     "2026-12-20": {
       "done": [
         "madrugar",
-        "limpiar"
+        "limpiar",
+        "publicar",
+        "editar"
       ]
     }
   }
