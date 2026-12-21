@@ -415,7 +415,10 @@
     },
     "2026-12-21": {
       "done": [
-        "limpiar"
+        "limpiar",
+        "llamada",
+        "arreglarme",
+        "leer"
       ]
     }
   }
