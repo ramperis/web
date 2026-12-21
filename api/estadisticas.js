@@ -19,6 +19,7 @@ module.exports = async (req, res) => {
 
   const { GESTION_PASS } = process.env;
   if (!GESTION_PASS || (req.headers['authorization'] || '') !== `Bearer ${GESTION_PASS}`) {
+    await new Promise(r => setTimeout(r, 800));
     return res.status(401).json({ error: 'Unauthorized' });
   }
 

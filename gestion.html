@@ -28,7 +28,6 @@
 <script type="text/babel">
 const { useState, useEffect, useRef } = React;
 
-const PASS        = "Gratitudeterna";
 const AUTH_KEY    = "ram_gestion_auth";
 const ESTADOS          = ["pendiente", "reserva", "completo", "no viene"];
 const ESTADOS_DONACION = ["confirmado", "estuvo", "no viene"];
@@ -55,8 +54,11 @@ function fmt(n)   {
   if (n === null || n === undefined || isNaN(n)) return "—";
   return n % 1 === 0 ? `${n}€` : `${n.toFixed(2)}€`;
 }
+function getPass() {
+  try { return localStorage.getItem(AUTH_KEY) || ""; } catch { return ""; }
+}
 function savedAuth() {
-  try { return localStorage.getItem(AUTH_KEY) === PASS; } catch { return false; }
+  return !!getPass();
 }
 
 function cobradoAs(a, s) {
@@ -301,7 +303,7 @@ function RespiraStats({ onBack }) {
 
   useEffect(() => {
     setLoading(true); setErr(false);
-    fetch('/api/estadisticas?days=' + days, { headers: { Authorization: `Bearer ${PASS}` } })
+    fetch('/api/estadisticas?days=' + days, { headers: { Authorization: `Bearer ${getPass()}` } })
       .then(r => { if (!r.ok) throw 0; return r.json(); })
       .then(d => { setData(d); setLoading(false); })
       .catch(() => { setErr(true); setLoading(false); });
@@ -505,14 +507,15 @@ function App() {
     if (!auth) return;
     setLoading(true);
     setLoadErr(false);
-    fetch('/api/gestion', { headers: { Authorization: `Bearer ${PASS}` } })
+    fetch('/api/gestion', { headers: { Authorization: `Bearer ${getPass()}` } })
       .then(r => r.ok ? r.json() : Promise.reject(r.status))
       .then(data => {
         setSesiones(data.sesiones || []);
         shaRef.current = data.sha || null;
         setLoading(false);
       })
-      .catch(() => {
+      .catch(st => {
+        if (st === 401) { try { localStorage.removeItem(AUTH_KEY); } catch {} setAuth(false); setLoading(false); return; }
         setLoadErr(true);
         setLoading(false);
       });
@@ -533,7 +536,7 @@ function App() {
       try {
         const r = await fetch('/api/gestion', {
           method: 'POST',
-          headers: { Authorization: `Bearer ${PASS}`, 'Content-Type': 'application/json' },
+          headers: { Authorization: `Bearer ${getPass()}`, 'Content-Type': 'application/json' },
           body: JSON.stringify({ sesiones: newSesiones, sha: shaRef.current }),
         });
         if (!r.ok) throw new Error();
@@ -560,13 +563,17 @@ function App() {
 
   // ── LOGIN ─────────────────────────────────────────────────────────────────
   function login() {
-    if (passIn === PASS) {
-      try { localStorage.setItem(AUTH_KEY, PASS); } catch {}
-      setAuth(true);
-    } else {
-      setPassErr(true);
-      setTimeout(() => setPassErr(false), 1500);
-    }
+    fetch('/api/gestion', { headers: { Authorization: `Bearer ${passIn}` } })
+      .then(r => {
+        if (!r.ok) throw r.status;
+        try { localStorage.setItem(AUTH_KEY, passIn); } catch {}
+        setPassIn("");
+        setAuth(true);
+      })
+      .catch(() => {
+        setPassErr(true);
+        setTimeout(() => setPassErr(false), 1500);
+      });
   }
   function logout() {
     try { localStorage.removeItem(AUTH_KEY); } catch {}

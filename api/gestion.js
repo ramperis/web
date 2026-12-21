@@ -13,6 +13,7 @@ module.exports = async (req, res) => {
   // Auth: el frontend manda el mismo PASS como Bearer token
   const authHeader = req.headers['authorization'] || '';
   if (!GESTION_PASS || authHeader !== `Bearer ${GESTION_PASS}`) {
+    await new Promise(r => setTimeout(r, 800));
     return res.status(401).json({ error: 'Unauthorized' });
   }
 

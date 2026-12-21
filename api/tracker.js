@@ -2,7 +2,9 @@ const REPO   = 'ramperis/web';
 const GH_URL = (file) => `https://api.github.com/repos/${REPO}/contents/${file}`;
 
 module.exports = async (req, res) => {
-  const { GESTION_TOKEN, GESTION_PASS: TRACKER_PASS } = process.env;
+  // Clave propia de los trackers (TRACKER_PASS). Si no existe, usa GESTION_PASS como hasta ahora.
+  const { GESTION_TOKEN, GESTION_PASS, TRACKER_PASS: TRACKER_ENV } = process.env;
+  const TRACKER_PASS = TRACKER_ENV || GESTION_PASS;
 
   res.setHeader('Access-Control-Allow-Origin',  req.headers.origin || '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
