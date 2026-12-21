@@ -249,7 +249,18 @@ const DAILY_MIN = 10;
 const WEEKLY_MIN = 80;
 
 // --- Sync via /api/tracker (mismo patrón que gestion.html) ---
-const API_PASS = 'Gratitudeterna'; // misma que GESTION_PASS en Vercel
+// La clave ya no está en el código: se pide una vez en cada dispositivo y se guarda solo en ese navegador.
+const KEY_STORE = 'tracker_key';
+let askedKey = false;
+function apiPass(){
+  let k=''; try{ k=localStorage.getItem(KEY_STORE)||''; }catch(e){}
+  if(!k && !askedKey){
+    askedKey=true;
+    k=(window.prompt('Clave del tracker')||'').trim();
+    if(k){ try{ localStorage.setItem(KEY_STORE,k); }catch(e){} }
+  }
+  return k;
+}
 let cloudSha = null;
 
 function setSyncStatus(msg){ try{ document.getElementById('sync-status').textContent=msg; }catch(e){} }
@@ -260,8 +271,9 @@ async function downloadFromCloud(){
     setSyncStatus('↓ …');
     const r = await fetch('/api/tracker?user='+USER, {
       method:'GET',
-      headers:{'Authorization':'Bearer '+API_PASS}
+      headers:{'Authorization':'Bearer '+apiPass()}
     });
+    if(r.status===401){try{localStorage.removeItem(KEY_STORE)}catch(e){} askedKey=false;}
     if(!r.ok) throw new Error(r.status);
     const {sha, days} = await r.json();
     cloudSha = sha;
@@ -307,9 +319,10 @@ async function syncFromCloud(){
     // POST: sube local y recibe merged desde GitHub
     const r = await fetch('/api/tracker?user='+USER, {
       method:'POST',
-      headers:{'Authorization':'Bearer '+API_PASS,'Content-Type':'application/json'},
+      headers:{'Authorization':'Bearer '+apiPass(),'Content-Type':'application/json'},
       body: JSON.stringify({days: daysPayload, sha: cloudSha})
     });
+    if(r.status===401){try{localStorage.removeItem(KEY_STORE)}catch(e){} askedKey=false;}
     if(!r.ok) throw new Error(r.status);
     const {sha, days} = await r.json();
     cloudSha = sha;
@@ -357,7 +370,7 @@ async function saveToCloud(data){
   try{
     const r = await fetch('/api/tracker?user='+USER, {
       method:'POST',
-      headers:{'Authorization':'Bearer '+API_PASS,'Content-Type':'application/json'},
+      headers:{'Authorization':'Bearer '+apiPass(),'Content-Type':'application/json'},
       body: JSON.stringify({days:{[data.date]:{done:data.done}}, sha:cloudSha})
     });
     if(r.ok){
