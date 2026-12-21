@@ -188,7 +188,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .ph-top{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 4px;font-size:11px;font-weight:600;color:#e9edef}
   .ph-notch{position:absolute;left:50%;top:8px;transform:translateX(-50%);width:84px;height:22px;background:#000;border-radius:14px}
   .ph-head{display:flex;align-items:center;gap:10px;padding:26px 14px 12px;background:#1f2c34}
-  .ph-av{width:36px;height:36px;border-radius:50%;background:var(--ambar);color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
+  .ph-av{width:36px;height:36px;flex:none;border-radius:50%;overflow:hidden;background:#2e2010}.ph-av img{display:block;width:100%;height:100%}
+  .com-sello{display:flex;align-items:center;gap:12px;margin-bottom:22px}.com-sello img{width:56px;height:56px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.4),0 0 0 1px rgba(245,240,228,.12)}.com-sello span{font-size:13px;line-height:1.35;color:rgba(245,240,228,.7)}.com-sello b{display:block;color:var(--arena);font-size:15px;font-weight:700}
+  .firma{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(46,32,16,.12);font-size:13px;color:var(--texto-sec)}.firma img{width:44px;height:44px;border-radius:12px}.firma b{display:block;font-size:14px;color:var(--texto-principal);font-weight:700}
   .ph-head b{display:block;font-size:13px;color:#e9edef;font-weight:600;line-height:1.2}
   .ph-head span{font-size:11px;color:#8696a0}
   .ph-chat{padding:14px 12px;display:grid;gap:8px;background:#0b141a}
@@ -297,6 +299,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="wrap">
       <div class="sigue-grid">
         <div>
+          <div class="com-sello"><img src="/img/breath-sound-logo.webp" alt="Breath &amp; Sound" width="56" height="56" loading="lazy"><span><b>Breath &amp; Sound</b>Audios guiados, música a medida y recursos</span></div>
           <h2>Si te ha sentado bien, sigue con ello</h2>
           <p class="lead">Más audios guiados y recursos para tu práctica, directamente donde mejor te venga.</p>
           <div id="comu" hidden>
@@ -318,7 +321,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="phone">
               <div class="ph-notch"></div>
               <div class="ph-top"><span>9:41</span><span>&nbsp;</span></div>
-              <div class="ph-head"><div class="ph-av">B&amp;S</div><div><b>Breath &amp; Sound</b><span>Audios y recursos</span></div></div>
+              <div class="ph-head"><div class="ph-av"><img src="/img/breath-sound-avatar.webp" alt="" width="36" height="36"></div><div><b>Breath &amp; Sound</b><span>Audios y recursos</span></div></div>
               <div class="ph-chat">
                 <div class="bub"><div class="t">Bienvenido/a</div>Aquí comparto audios guiados y recursos para tu práctica.<time>10:02</time></div>
                 <div class="bub audio"><div class="pl"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div><div style="flex:1"><div class="bars"><i style="height:6px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:8px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:9px"></i><i style="height:17px"></i><i style="height:11px"></i><i style="height:6px"></i><i style="height:15px"></i><i style="height:19px"></i><i style="height:8px"></i><i style="height:13px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i></div><small>14:13</small></div></div>
@@ -339,6 +342,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <h2>Quién te guía</h2>
         <p>Soy Ram. Facilito breathwork y sonido, y grabo estas prácticas para que puedas volver a ellas cuando lo necesites, estés donde estés.</p>
         <p class="despedida">Hasta la próxima respiración.</p>
+        <div class="firma"><img src="/img/breath-sound-logo.webp" alt="Breath &amp; Sound" width="44" height="44" loading="lazy"><span><b>Breath &amp; Sound</b>Respiración y sonido, con música a medida</span></div>
       </div>
     </div>
   </section>
