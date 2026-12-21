@@ -184,12 +184,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .oemail::before,.oemail::after{content:'';flex:1;height:1px;background:rgba(245,240,228,.14)}
   .oemail{max-width:460px}
   .phone-stage{position:relative;display:flex;justify-content:center;height:430px;overflow:hidden;margin-top:6px}
-  .phone{width:268px;height:520px;flex:none;background:#0b141a;border:9px solid #3a2a17;border-radius:42px;box-shadow:0 30px 70px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.06);transform:rotate(5deg) translateY(6px);transform-origin:50% 100%;overflow:hidden}
+  .phone{width:268px;height:520px;flex:none;background:#0b141a;border:9px solid #101012;border-radius:42px;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1.5px #4a4a50,inset 0 0 0 1px rgba(255,255,255,.08);transform:rotate(5deg) translateY(6px);transform-origin:50% 100%;overflow:hidden}
   .ph-top{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 4px;font-size:11px;font-weight:600;color:#e9edef}
   .ph-notch{position:absolute;left:50%;top:8px;transform:translateX(-50%);width:84px;height:22px;background:#000;border-radius:14px}
   .ph-head{display:flex;align-items:center;gap:10px;padding:26px 14px 12px;background:#1f2c34}
+  .ph-sys{display:flex;align-items:center;gap:5px}.ph-sys svg{height:10px;width:auto;fill:#e9edef;display:block}
   .ph-av{width:36px;height:36px;flex:none;border-radius:50%;overflow:hidden;background:#2e2010}.ph-av img{display:block;width:100%;height:100%}
   .com-sello{display:flex;align-items:center;gap:12px;margin-bottom:22px}.com-sello img{width:56px;height:56px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.4),0 0 0 1px rgba(245,240,228,.12)}.com-sello span{font-size:13px;line-height:1.35;color:rgba(245,240,228,.7)}.com-sello b{display:block;color:var(--arena);font-size:15px;font-weight:700}
+  .sobre{margin:22px 0 0}
   .firma{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(46,32,16,.12);font-size:13px;color:var(--texto-sec)}.firma img{width:44px;height:44px;border-radius:12px}.firma b{display:block;font-size:14px;color:var(--texto-principal);font-weight:700}
   .ph-head b{display:block;font-size:13px;color:#e9edef;font-weight:600;line-height:1.2}
   .ph-head span{font-size:11px;color:#8696a0}
@@ -341,7 +343,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div class="phone-stage" aria-hidden="true">
             <div class="phone">
               <div class="ph-notch"></div>
-              <div class="ph-top"><span>9:41</span><span>&nbsp;</span></div>
+              <div class="ph-top"><span>9:41</span><span class="ph-sys"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="5" y="5.5" width="3" height="6.5" rx=".8"/><rect x="10" y="3" width="3" height="9" rx=".8"/><rect x="15" y="0" width="3" height="12" rx=".8"/></svg><svg viewBox="0 0 17 12"><path d="M8.5 2.3c2.3 0 4.4.9 6 2.4l1-1.1A10.4 10.4 0 0 0 8.5.8C5.700.8 3.100 1.900 1.500 3.600l1 1.100a8.900 8.900 0 0 1 6-2.400zm0 3.600c1.400 0 2.700.5 3.700 1.400l1-1.100a7.300 7.300 0 0 0-9.500 0l1 1.100c1-.9 2.300-1.400 3.800-1.400zm0 3.500c.7 0 1.300.3 1.800.7L8.500 12 6.700 10.100c.5-.4 1.100-.7 1.800-.7z"/></svg><svg viewBox="0 0 27 12"><rect x=".5" y=".5" width="22" height="11" rx="3.2" fill="none" stroke="#e9edef" opacity=".5"/><rect x="2" y="2" width="17" height="8" rx="2"/><rect x="24" y="4" width="2" height="4" rx="1" opacity=".5"/></svg></span></div>
               <div class="ph-head">
                 <svg class="ph-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#e9edef" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 <div class="ph-av"><img src="/img/breath-sound-avatar.webp" alt="" width="36" height="36"></div>
@@ -350,10 +352,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               </div>
               <div class="ph-chat">
                 <div class="ph-date">HOY</div>
-                <div class="bub"><div class="who"><span>Ram Peris</span><em>Admin</em></div>Qué bien tenerte por aquí. Soy Ram. Dejo aquí los audios que grabo y lo que me ayuda a mí a parar un rato.<time>10:02</time></div>
+                <div class="bub"><div class="who"><span>Ram Peris</span><em>Admin</em></div>Hola familia! Por aquí os dejo un nuevo audio para cuando necesites parar, regularte o simplemente reconectar contigo.<time>10:02</time></div>
                 <div class="bub audio"><div class="pl"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div><div style="flex:1"><div class="bars"><i style="height:6px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:8px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:9px"></i><i style="height:17px"></i><i style="height:11px"></i><i style="height:6px"></i><i style="height:15px"></i><i style="height:19px"></i><i style="height:8px"></i><i style="height:13px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i></div><small>14:13</small></div><span class="react">🙏</span></div>
-                <div class="bub">Es la misma de la web, por si un día quieres repetirla.<time>10:03</time></div>
-                <div class="bub">Auriculares, un sitio tranquilo y unos minutos para ti. Con eso basta. 🤍<time>10:04</time></div>
+                <div class="bub">Auriculares, un sitio tranquilo y unos minutos para ti. Cuidaos mucho 🤍<time>10:03</time></div>
               </div>
               <div class="ph-bar"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2" fill="#8696a0"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="#8696a0" stroke-width="2"/></svg><span>Solo los administradores pueden enviar mensajes</span></div>
             </div>
@@ -370,6 +371,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <h2>Quién te guía</h2>
         <p>Soy Ram. Facilito breathwork y sonido, y grabo estas prácticas para que puedas volver a ellas cuando lo necesites, estés donde estés.</p>
         <p class="despedida">Hasta la próxima respiración.</p>
+        <p class="sobre"><a class="btn btn-line-dark" href="/sobre-mi" data-cta="sobre_mi">Conoce más sobre mí</a></p>
         <div class="firma"><img src="/img/breath-sound-logo.webp" alt="Breath&amp;Sound" width="44" height="44" loading="lazy"><span><b>Breath&amp;Sound</b>Respiración y sonido, con música a medida</span></div>
       </div>
     </div>
