@@ -292,6 +292,186 @@ function SyncBar({state, onRetry}) {
 }
 
 // ── APP ──────────────────────────────────────────────────────────────────────
+// ── ESTADÍSTICAS de la landing /respira ─────────────────────
+function RespiraStats({ onBack }) {
+  const [days, setDays]       = useState(30);
+  const [data, setData]       = useState(null);
+  const [err, setErr]         = useState(false);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    setLoading(true); setErr(false);
+    fetch('/api/estadisticas?days=' + days, { headers: { Authorization: `Bearer ${PASS}` } })
+      .then(r => { if (!r.ok) throw 0; return r.json(); })
+      .then(d => { setData(d); setLoading(false); })
+      .catch(() => { setErr(true); setLoading(false); });
+  }, [days]);
+
+  const card = { background:"#fff", border:"1px solid #e0d8c8", borderRadius:14, padding:"16px 18px", marginBottom:12 };
+  const h    = { fontSize:11, letterSpacing:1.5, textTransform:"uppercase", color:"#B87A3A", fontWeight:800, marginBottom:12 };
+  const pct  = (a, b) => b > 0 ? Math.round(a / b * 100) + "%" : "–";
+
+  const Bar = ({ label, value, base, color }) => {
+    const w = base > 0 ? Math.min(100, value / base * 100) : 0;
+    return (
+      <div style={{marginBottom:9}}>
+        <div style={{display:"flex",justifyContent:"space-between",fontSize:13,marginBottom:3}}>
+          <span style={{fontWeight:600}}>{label}</span>
+          <span style={{color:"#8a7a60"}}><b style={{color:"#2E2010"}}>{value}</b>{base > 0 ? " · " + pct(value, base) : ""}</span>
+        </div>
+        <div style={{height:8,background:"#eee6d4",borderRadius:6,overflow:"hidden"}}>
+          <div style={{width:w + "%",height:"100%",background:color || "#B87A3A",borderRadius:6}}/>
+        </div>
+      </div>
+    );
+  };
+
+  let body;
+  if (loading) body = <div style={{textAlign:"center",color:"#B87A3A",marginTop:40}}>cargando…</div>;
+  else if (err) body = <div style={{textAlign:"center",color:"#c0392b",marginTop:40}}>no se han podido cargar las estadísticas</div>;
+  else if (!data.configured) body = (
+    <div style={card}>
+      <div style={h}>falta un paso</div>
+      <div style={{fontSize:14,lineHeight:1.6}}>Las estadísticas necesitan una base de datos de contadores (Upstash Redis, gratis). Conéctala al proyecto en Vercel (Storage) y vuelve a desplegar. La landing ya está enviando los eventos.</div>
+    </div>
+  );
+  else {
+    const t = data.totals || {}, u = data.uniques || {};
+    const g = k => t[k] || 0;
+    const visitas = u["respira_section|hero"] || 0;
+    const play = u["respira_play"] || 0, comp = u["respira_complete"] || 0;
+    const leads = u["respira_lead|newsletter"] || 0;
+    const comu = u["respira_cta|comunidad"] || 0, sobre = u["respira_cta|sobre_mi"] || 0;
+    const loads = g("respira_section|hero");
+    const porDia = data.days.map(d => ({ d, v:(data.daily[d]||{})["respira_section|hero"]||0, p:(data.daily[d]||{})["respira_play"]||0 }));
+    const maxDia = Math.max(1, ...porDia.map(x => x.v));
+    const origen = Object.keys(t).filter(k => k.startsWith("respira_visit|")).map(k => [k.split("|")[1], t[k]]).sort((a,b) => b[1]-a[1]).slice(0,8);
+    const origenTot = origen.reduce((n,x) => n + x[1], 0);
+    const pausas = [0,0,0,0];
+    Object.keys(t).filter(k => k.startsWith("respira_pause|")).forEach(k => { const p = parseInt(k.split("|")[1],10) || 0; pausas[Math.min(3, Math.floor(p/25))] += t[k]; });
+    const pausasTot = pausas.reduce((a,b) => a+b, 0);
+    const ctas = Object.keys(t).filter(k => k.startsWith("respira_cta|")).map(k => [k.split("|")[1].replace(/_/g," "), t[k]]).sort((a,b) => b[1]-a[1]);
+    const KPI = ({ label, value, sub }) => (
+      <div style={{...card, marginBottom:0, padding:"14px 14px"}}>
+        <div style={{fontSize:11,color:"#8a7a60",fontWeight:700,marginBottom:4}}>{label}</div>
+        <div style={{fontSize:26,fontWeight:800,lineHeight:1.1}}>{value}</div>
+        <div style={{fontSize:12,color:"#B87A3A",fontWeight:700,marginTop:3,minHeight:16}}>{sub}</div>
+      </div>
+    );
+    body = (
+      <>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(2,1fr)",gap:10,marginBottom:12}}>
+          <KPI label="visitas (sesiones)" value={visitas}/>
+          <KPI label="dan al play" value={play} sub={pct(play, visitas) + " de las visitas"}/>
+          <KPI label="terminan el audio" value={comp} sub={pct(comp, play) + " de quien da play"}/>
+          <KPI label="dejan el correo" value={leads} sub={pct(leads, visitas) + " de las visitas"}/>
+          <KPI label="clic en comunidad" value={comu} sub={pct(comu, visitas) + " de las visitas"}/>
+          <KPI label="clic en sobre mí" value={sobre} sub={pct(sobre, visitas) + " de las visitas"}/>
+        </div>
+
+        <div style={card}>
+          <div style={h}>embudo del audio (sesiones únicas)</div>
+          <Bar label="visitan la página" value={visitas} base={visitas} color="#2E2010"/>
+          <Bar label="dan al play" value={play} base={visitas}/>
+          <Bar label="llegan al 25 %" value={u["respira_25"]||0} base={visitas}/>
+          <Bar label="llegan al 50 %" value={u["respira_50"]||0} base={visitas}/>
+          <Bar label="llegan al 75 %" value={u["respira_75"]||0} base={visitas}/>
+          <Bar label="lo terminan" value={comp} base={visitas} color="#6a8a70"/>
+        </div>
+
+        <div style={card}>
+          <div style={h}>visitas y plays por día</div>
+          <div style={{display:"flex",alignItems:"flex-end",gap:2,height:90}}>
+            {porDia.map(x => (
+              <div key={x.d} title={x.d + " · " + x.v + " visitas · " + x.p + " plays"} style={{flex:1,display:"flex",flexDirection:"column",justifyContent:"flex-end",height:"100%"}}>
+                <div style={{height:(x.v/maxDia*100) + "%",minHeight:x.v?2:0,background:"#e3d3b8",borderRadius:"3px 3px 0 0",position:"relative"}}>
+                  <div style={{position:"absolute",bottom:0,left:0,right:0,height:x.v?(x.p/x.v*100)+"%":0,background:"#B87A3A",borderRadius:"3px 3px 0 0"}}/>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div style={{display:"flex",justifyContent:"space-between",fontSize:11,color:"#8a7a60",marginTop:6}}>
+            <span>{porDia[0].d.slice(5)}</span><span><b style={{color:"#B87A3A"}}>■</b> plays · <b style={{color:"#d8c6a4"}}>■</b> visitas</span><span>{porDia[porDia.length-1].d.slice(5)}</span>
+          </div>
+        </div>
+
+        <div style={card}>
+          <div style={h}>cuánto bajan por la página</div>
+          <Bar label="25 %" value={g("respira_scroll|25")} base={loads}/>
+          <Bar label="50 %" value={g("respira_scroll|50")} base={loads}/>
+          <Bar label="75 %" value={g("respira_scroll|75")} base={loads}/>
+          <Bar label="90 %" value={g("respira_scroll|90")} base={loads}/>
+        </div>
+
+        <div style={card}>
+          <div style={h}>secciones vistas</div>
+          <Bar label="portada" value={g("respira_section|hero")} base={loads}/>
+          <Bar label="qué vas a hacer" value={g("respira_section|practica")} base={loads}/>
+          <Bar label="antes de empezar" value={g("respira_section|antes")} base={loads}/>
+          <Bar label="comunidad y correo" value={g("respira_section|sigue")} base={loads}/>
+          <Bar label="quién te guía" value={g("respira_section|quien")} base={loads}/>
+        </div>
+
+        <div style={card}>
+          <div style={h}>formulario del correo</div>
+          <Bar label="empiezan a escribir" value={g("respira_form_start")} base={loads}/>
+          <Bar label="pulsan enviar" value={g("respira_form_submit")} base={loads}/>
+          <Bar label="se suscriben" value={g("respira_lead|newsletter")} base={loads} color="#6a8a70"/>
+          <div style={{fontSize:12,color:"#8a7a60",marginTop:8}}>
+            errores: correo {g("respira_form_error|email")} · casilla {g("respira_form_error|consent")} · servidor {g("respira_form_error|server")}
+          </div>
+        </div>
+
+        <div style={card}>
+          <div style={h}>dónde pausan el audio</div>
+          {pausasTot === 0 ? <div style={{fontSize:13,color:"#8a7a60"}}>sin pausas todavía</div> : (
+            <>
+              <Bar label="primer cuarto" value={pausas[0]} base={pausasTot}/>
+              <Bar label="segundo cuarto" value={pausas[1]} base={pausasTot}/>
+              <Bar label="tercer cuarto" value={pausas[2]} base={pausasTot}/>
+              <Bar label="último cuarto" value={pausas[3]} base={pausasTot}/>
+            </>
+          )}
+        </div>
+
+        <div style={card}>
+          <div style={h}>de dónde vienen</div>
+          {origen.length === 0 ? <div style={{fontSize:13,color:"#8a7a60"}}>sin datos todavía</div> :
+            origen.map(([n,v]) => <Bar key={n} label={n} value={v} base={origenTot}/>)}
+          <div style={{fontSize:11,color:"#a89878",marginTop:6}}>añade ?utm_source=instagram al enlace para ver el origen de los mensajes privados</div>
+        </div>
+
+        <div style={card}>
+          <div style={h}>clics y tiempo</div>
+          {ctas.length === 0 ? <div style={{fontSize:13,color:"#8a7a60"}}>sin clics todavía</div> :
+            ctas.map(([n,v]) => <Bar key={n} label={n} value={v} base={0}/>)}
+          <div style={{fontSize:12,color:"#8a7a60",marginTop:8}}>
+            se quedan más de 30 s: {g("respira_time|30s")} · 1 min: {g("respira_time|60s")} · 3 min: {g("respira_time|180s")}
+          </div>
+        </div>
+      </>
+    );
+  }
+
+  return (
+    <div style={{...wrap, maxWidth:640}}>
+      <div style={{padding:"28px 20px 14px",borderBottom:"1px solid #e0d8c8",display:"flex",alignItems:"center",gap:14}}>
+        <button onClick={onBack} style={backB}>‹</button>
+        <div style={{flex:1}}>
+          <div style={{fontSize:11,letterSpacing:2,textTransform:"uppercase",color:"#B87A3A",fontWeight:800,marginBottom:2}}>landing</div>
+          <div style={{fontSize:22,fontWeight:800}}>respira</div>
+        </div>
+        <div style={{display:"flex",gap:6}}>
+          {[7,30,90].map(n => (
+            <button key={n} onClick={() => setDays(n)} style={{padding:"6px 12px",borderRadius:20,border:"none",background:days===n?"#2E2010":"#e8e0d0",color:days===n?"#F5F0E4":"#8a7a60",fontWeight:700,fontSize:12,cursor:"pointer"}}>{n} d</button>
+          ))}
+        </div>
+      </div>
+      <div style={{padding:"16px 20px 0"}}>{body}</div>
+    </div>
+  );
+}
+
 function App() {
   const [auth,        setAuth]        = useState(savedAuth);
   const [passIn,      setPassIn]      = useState("");
@@ -497,6 +677,8 @@ function App() {
   );
 
   // ── CONFIG ────────────────────────────────────────────────────────────────
+  if (vista === "respira") return <RespiraStats onBack={() => setVista("sesiones")}/>;
+
   if (vista === "config" && config) {
     const pv  = parseFloat(config.precioTotal)||0;
     const pvR = parseFloat(config.precioReserva)||0;
@@ -646,6 +828,7 @@ function App() {
           <SyncBar state={syncState} onRetry={() => triggerSave(sesiones)}/>
           <div style={{display:"flex",gap:10,alignItems:"center",flexShrink:0}}>
             <button onClick={nuevaSesion} style={{background:"#B87A3A",color:"#F5F0E4",border:"none",borderRadius:10,padding:"8px 20px",fontWeight:800,cursor:"pointer",fontSize:13,fontFamily:"'Nunito',sans-serif"}}>+ nueva sesión</button>
+            <button onClick={() => setVista("respira")} style={{background:"none",border:"none",color:"#B87A3A",fontSize:12,fontWeight:700,cursor:"pointer",fontFamily:"'Nunito',sans-serif"}}>respira</button>
             <button onClick={logout} style={{background:"none",border:"none",color:"#c0a880",fontSize:12,cursor:"pointer",fontFamily:"'Nunito',sans-serif"}}>salir</button>
           </div>
         </div>
@@ -869,7 +1052,10 @@ function App() {
           <div style={{fontSize:11,letterSpacing:2,textTransform:"uppercase",color:"#B87A3A",fontWeight:800,marginBottom:4}}>ram peris</div>
           <div style={{fontSize:24,fontWeight:800}}>sesiones</div>
         </div>
-        <button onClick={logout} style={{background:"none",border:"none",color:"#c0a880",fontSize:11,cursor:"pointer",paddingBottom:4}}>salir</button>
+        <div style={{display:"flex",gap:14,alignItems:"flex-end"}}>
+          <button onClick={() => setVista("respira")} style={{background:"none",border:"none",color:"#B87A3A",fontSize:11,fontWeight:700,cursor:"pointer",paddingBottom:4}}>respira</button>
+          <button onClick={logout} style={{background:"none",border:"none",color:"#c0a880",fontSize:11,cursor:"pointer",paddingBottom:4}}>salir</button>
+        </div>
       </div>
       <SyncBar state={syncState} onRetry={() => triggerSave(sesiones)}/>
       <div style={{padding:"10px 20px 4px",display:"flex",gap:6,overflowX:"auto",scrollbarWidth:"none",WebkitOverflowScrolling:"touch"}}>

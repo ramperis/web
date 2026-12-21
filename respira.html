@@ -397,7 +397,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* ── Configuración ─────────────────────────────────────────── */
   var COMUNIDAD_URL = 'https://chat.whatsapp.com/EpgJFHt8v3UEhjOxwEZ4vJ';   // pega aquí el enlace de invitación de la comunidad de WhatsApp (chat.whatsapp.com/...)
 
-  function track(ev,extra){window.dataLayer=window.dataLayer||[];var o={event:ev};for(var k in (extra||{}))o[k]=extra[k];window.dataLayer.push(o)}
+  /* Medición propia (sin cookies): contadores anónimos en /api/evento, visibles en /gestion */
+  var vid=(function(){try{var v=sessionStorage.getItem('rvid');if(!v){v=Math.random().toString(36).slice(2,12)+Date.now().toString(36);sessionStorage.setItem('rvid',v)}return v}catch(e){return ''}})();
+  function own(ev,d){try{var body=JSON.stringify({e:ev,d:d==null?'':d,v:vid});if(navigator.sendBeacon&&navigator.sendBeacon('/api/evento',new Blob([body],{type:'application/json'})))return;fetch('/api/evento',{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true})}catch(e){}}
+  function track(ev,extra){
+    window.dataLayer=window.dataLayer||[];var o={event:ev};for(var k in (extra||{}))o[k]=extra[k];window.dataLayer.push(o);
+    extra=extra||{};own(ev,extra.detail!==undefined?extra.detail:(extra.cta||extra.method||''));
+  }
+  (function(){var src='directo';try{var q=new URLSearchParams(location.search);src=q.get('utm_source')||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,''):'directo')}catch(e){}own('respira_visit',src)})();
 
   /* ── Reproductor ───────────────────────────────────────────── */
   var a=document.getElementById('audio'),p=document.getElementById('player'),b=document.getElementById('play'),
