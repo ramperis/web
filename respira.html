@@ -286,7 +286,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="wave" id="bar" role="slider" aria-label="Progreso del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"></div>
     <div class="times"><span id="cur">0:00</span><span id="dur">14:13</span></div>
     <audio id="audio" preload="metadata" src="/audio/respiracion-guiada-ram-peris.mp3"></audio>
-    <p class="player-foot inicio">Mejor con auriculares, sentado o tumbado. No la hagas conduciendo ni en el agua. <a href="#antes">Antes de empezar</a></p>
+    <p class="player-foot inicio">Mejor con auriculares, sentado o tumbado. No la hagas conduciendo ni en el agua. <a href="#antes" data-cta="antes_de_empezar">Antes de empezar</a></p>
     <div class="player-foot final">
       <p>Gracias por permitirte este espacio. Hasta la próxima respiración.</p>
       <a class="btn btn-fill" href="#sigue" data-cta="final_player">Seguir practicando</a>
@@ -348,7 +348,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <form id="news" novalidate>
               <label class="t" for="email">Tu correo</label>
               <input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email" inputmode="email" required>
-              <label class="consent"><input type="checkbox" id="consent" required><span>Acepto recibir correos de Ram Peris y la <a href="/politica-privacidad" target="_blank" rel="noopener">política de privacidad</a>. Puedes darte de baja cuando quieras.</span></label>
+              <label class="consent"><input type="checkbox" id="consent" required><span>Acepto recibir correos de Ram Peris y la <a href="/politica-privacidad" target="_blank" rel="noopener" data-cta="politica_privacidad">política de privacidad</a>. Puedes darte de baja cuando quieras.</span></label>
               <button class="btn btn-line" type="submit" id="news-btn">Quiero recibirlo</button>
               <p class="form-msg" id="news-msg" role="status" aria-live="polite"></p>
             </form>
@@ -402,28 +402,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* ── Reproductor ───────────────────────────────────────────── */
   var a=document.getElementById('audio'),p=document.getElementById('player'),b=document.getElementById('play'),
       bar=document.getElementById('bar'),cur=document.getElementById('cur'),dur=document.getElementById('dur');
-  var started=false,half=false,N=56,bars=[];
+  var started=false,hits={},N=56,bars=[];
   var H=[.35,.5,.42,.7,.55,.3,.62,.8,.5,.38,.66,.9,.58,.44,.72,.34,.6,.84,.46,.52,.78,.4,.64,.3,.7,.56,.9,.48,.36,.68,.82,.5,.42,.74,.32,.6,.88,.54,.4,.66,.76,.46,.34,.7,.58,.8,.44,.62,.38,.72,.5,.3,.64,.52,.4,.28];
   for(var i=0;i<N;i++){var sp=document.createElement('span');sp.style.height=Math.round(14+H[i%H.length]*34)+'px';bar.appendChild(sp);bars.push(sp)}
   function paint(r){var k=Math.round(r*N);for(var i=0;i<N;i++)bars[i].classList.toggle('on',i<k)}
   function f(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
   b.addEventListener('click',function(){a.paused?a.play():a.pause()});
   a.addEventListener('play',function(){p.classList.add('playing');p.classList.remove('done');b.setAttribute('aria-label','Pausar');if(!started){started=true;track('respira_play')}});
-  a.addEventListener('pause',function(){p.classList.remove('playing');b.setAttribute('aria-label','Reproducir')});
+  a.addEventListener('pause',function(){p.classList.remove('playing');b.setAttribute('aria-label','Reproducir');if(!a.ended&&a.duration)track('respira_pause',{detail:Math.round(a.currentTime/a.duration*100)})});
   a.addEventListener('ended',function(){p.classList.remove('playing');p.classList.add('done');track('respira_complete')});
   a.addEventListener('loadedmetadata',function(){dur.textContent=f(a.duration)});
   a.addEventListener('timeupdate',function(){
     var r=a.duration?a.currentTime/a.duration:0;
     paint(r);cur.textContent=f(a.currentTime);bar.setAttribute('aria-valuenow',Math.round(r*100));
-    if(!half&&r>=.5){half=true;track('respira_50')}
+    [25,50,75].forEach(function(m){if(!hits[m]&&r>=m/100){hits[m]=1;track('respira_'+m)}});
   });
-  bar.addEventListener('click',function(e){var r=bar.getBoundingClientRect();if(a.duration)a.currentTime=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width))*a.duration});
+  bar.addEventListener('click',function(e){var r=bar.getBoundingClientRect();if(a.duration){var q=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));a.currentTime=q*a.duration;track('respira_seek',{detail:Math.round(q*100)})}});
   bar.addEventListener('keydown',function(e){if(e.key==='ArrowRight')a.currentTime+=10;if(e.key==='ArrowLeft')a.currentTime-=10});
 
   /* ── Enlaces ───────────────────────────────────────────────── */
   if(COMUNIDAD_URL){var c=document.getElementById('comu');document.getElementById('comu-link').href=COMUNIDAD_URL;c.hidden=false}
   Array.prototype.forEach.call(document.querySelectorAll('[data-cta]'),function(el){
-    el.addEventListener('click',function(){track('respira_cta',{cta:el.getAttribute('data-cta')})});
+    el.addEventListener('click',function(){track('respira_cta',{cta:el.getAttribute('data-cta'),detail:el.getAttribute('data-cta')})});
   });
 
   /* ── Newsletter (Brevo, vía /api/subscribe) ────────────────── */
@@ -432,17 +432,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     e.preventDefault();
     var email=document.getElementById('email').value.trim();
     msg.className='form-msg';
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Revisa el correo: parece que falta algo.';msg.classList.add('err');return}
-    if(!document.getElementById('consent').checked){msg.textContent='Marca la casilla para poder enviártelo.';msg.classList.add('err');return}
-    btn.disabled=true;btn.textContent='Enviando…';
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Revisa el correo: parece que falta algo.';msg.classList.add('err');track('respira_form_error',{detail:'email'});return}
+    if(!document.getElementById('consent').checked){msg.textContent='Marca la casilla para poder enviártelo.';msg.classList.add('err');track('respira_form_error',{detail:'consent'});return}
+    btn.disabled=true;btn.textContent='Enviando…';track('respira_form_submit');
     fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:'respira'})})
       .then(function(r){
         if(!r.ok)throw 0;
-        track('respira_lead',{method:'newsletter'});
+        track('respira_lead',{method:'newsletter',detail:'newsletter'});
         form.innerHTML='<p class="form-msg ok">Listo. Ya estás dentro. Pronto tendrás noticias mías.</p>';
       })
-      .catch(function(){btn.disabled=false;btn.textContent='Quiero recibirlo';msg.textContent='No se ha podido enviar. Inténtalo de nuevo en un momento.';msg.classList.add('err')});
+      .catch(function(){track('respira_form_error',{detail:'server'});btn.disabled=false;btn.textContent='Quiero recibirlo';msg.textContent='No se ha podido enviar. Inténtalo de nuevo en un momento.';msg.classList.add('err')});
   });
+  /* ── Analítica de la landing ───────────────────────────────── */
+  var em=document.getElementById('email'),fs=false;
+  em.addEventListener('focus',function(){if(!fs){fs=true;track('respira_form_start')}});
+  var secs=[['header.hero','hero'],['section.practica','practica'],['section.antes','antes'],['section.sigue','sigue'],['section.directo','quien']];
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){track('respira_section',{detail:e.target.getAttribute('data-sec')});io.unobserve(e.target)}})},{threshold:.35});
+    secs.forEach(function(x){var el=document.querySelector(x[0]);if(el){el.setAttribute('data-sec',x[1]);io.observe(el)}});
+  }
+  var sd={};
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement,r=(h.scrollTop+window.innerHeight)/h.scrollHeight;
+    [25,50,75,90].forEach(function(m){if(!sd[m]&&r>=m/100){sd[m]=1;track('respira_scroll',{detail:m})}});
+  },{passive:true});
+  var sec=0;
+  setInterval(function(){if(document.hidden)return;sec++;if(sec===30||sec===60||sec===180)track('respira_time',{detail:sec+'s'})},1000);
 })();
 </script>
 </body>
