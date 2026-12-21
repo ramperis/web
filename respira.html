@@ -18,154 +18,308 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--tierra-noche:#2E2010;--arena:#F5F0E4;--arena-oscura:#EDE6D2;--ambar:#B87A3A;--texto:#2E2010;--texto-sec:#5b4a33}
+  :root{
+    --noche:#2E2010; --noche-2:#3a2a17; --arena:#F5F0E4; --arena-2:#EDE6D2;
+    --ambar:#B87A3A; --ambar-texto:#8A5A22; --ambar-btn:#98602A; --ambar-claro:#E2B27A;
+    --texto:#2E2010; --texto-sec:#5b4a33;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{font-family:'Inter',system-ui,sans-serif;background:var(--arena);color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased}
-  .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 24px}
-  .kicker{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ambar);margin-bottom:14px}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--ambar-btn);outline-offset:3px;border-radius:6px}
+  .dark :focus-visible{outline-color:var(--ambar-claro)}
+  .wrap{width:100%;max-width:960px;margin:0 auto;padding:0 24px}
+  h2{font-size:clamp(24px,4.4vw,34px);font-weight:800;line-height:1.14;letter-spacing:-.015em;text-wrap:balance}
 
-  .hero{position:relative;background:var(--tierra-noche) url('/img/respira-hero-respiracion-guiada.webp') center 30%/cover no-repeat;color:var(--arena);padding:84px 0 150px}
-  .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,32,16,.35) 0%,rgba(46,32,16,.55) 55%,rgba(46,32,16,.9) 100%)}
+  /* HERO */
+  .hero{position:relative;background:var(--noche) url('/img/respira-hero-respiracion-guiada.webp') center 30%/cover no-repeat;color:var(--arena);padding:26px 0 148px}
+  .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,32,16,.5) 0%,rgba(46,32,16,.55) 50%,rgba(46,32,16,.92) 100%)}
   .hero .wrap{position:relative}
-  .hero .kicker{color:#E2B27A}
-  @media(min-width:900px){.hero{background-size:150% auto;background-position:0 22%}.hero::before{background:linear-gradient(90deg,rgba(46,32,16,.85) 0%,rgba(46,32,16,.55) 45%,rgba(46,32,16,.15) 100%),linear-gradient(180deg,rgba(46,32,16,0) 60%,rgba(46,32,16,.85) 100%)}}
-  .hero h1{font-size:clamp(34px,8vw,60px);font-weight:800;line-height:1.08;max-width:640px;margin-bottom:18px;text-wrap:balance}
-  .hero .sub{font-size:clamp(16px,2.2vw,19px);line-height:1.65;color:rgba(245,240,228,.85);max-width:540px}
+  .marca{font-size:14px;font-weight:700;letter-spacing:.02em;text-decoration:none;display:inline-block;margin-bottom:54px}
+  .kicker{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ambar-claro);margin-bottom:14px}
+  .hero h1{font-size:clamp(36px,8.4vw,64px);font-weight:800;line-height:1.05;letter-spacing:-.025em;max-width:620px;margin-bottom:18px;text-wrap:balance}
+  .hero .sub{font-size:clamp(16px,2.1vw,19px);line-height:1.65;color:rgba(245,240,228,.88);max-width:520px}
+  @media(min-width:900px){
+    .hero{background-size:150% auto;background-position:0 22%}
+    .hero::before{background:linear-gradient(90deg,rgba(46,32,16,.88) 0%,rgba(46,32,16,.55) 45%,rgba(46,32,16,.12) 100%),linear-gradient(180deg,rgba(46,32,16,0) 60%,rgba(46,32,16,.85) 100%)}
+  }
 
-  .player-wrap{position:relative;margin-top:-92px}
-  .player{background:var(--tierra-noche);color:var(--arena);border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(46,32,16,.35);max-width:560px}
-  .player-top{display:flex;align-items:center;gap:16px;margin-bottom:18px}
-  .play{flex:none;width:62px;height:62px;border-radius:50%;border:0;background:var(--ambar);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}
-  .play:hover{background:#9c6428;transform:scale(1.05)}
+  /* PLAYER */
+  .player-wrap{position:relative;margin-top:-100px}
+  .player{background:var(--noche);color:var(--arena);border-radius:22px;padding:24px;box-shadow:0 24px 60px rgba(46,32,16,.38);max-width:540px}
+  .player-top{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+  .play{flex:none;width:64px;height:64px;border-radius:50%;border:0;background:var(--ambar-btn);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .25s var(--ease),background .2s}
+  .play:hover{background:#82511f;transform:scale(1.06)}
+  .play:active{transform:scale(.96)}
   .play svg{width:24px;height:24px;fill:currentColor}
   .play .i-pause{display:none}
   .playing .play .i-play{display:none}
   .playing .play .i-pause{display:block}
-  .meta strong{display:block;font-size:16px;font-weight:700;margin-bottom:2px}
-  .meta span{font-size:13px;color:rgba(245,240,228,.65)}
-  .bar{position:relative;height:6px;background:rgba(245,240,228,.18);border-radius:6px;cursor:pointer}
-  .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--ambar);border-radius:6px}
-  .times{display:flex;justify-content:space-between;font-size:12px;color:rgba(245,240,228,.55);margin-top:10px;font-variant-numeric:tabular-nums}
-  .player-note{margin-top:14px;font-size:13px;color:rgba(245,240,228,.65)}
-
-  section{padding:64px 0 0}
-  h2{font-size:clamp(24px,4.6vw,34px);font-weight:800;line-height:1.15;margin-bottom:12px;text-wrap:balance}
-  .lead{font-size:16px;color:var(--texto-sec);max-width:560px;margin-bottom:30px}
-  .pasos{display:grid;gap:16px}
-  .paso{background:var(--arena-oscura);border-radius:16px;padding:24px 24px 22px;display:grid;grid-template-columns:44px 1fr;gap:6px 16px}
-  .paso .n{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--tierra-noche);color:var(--arena);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
-  .paso strong{font-size:17px;font-weight:700;align-self:end}
-  .paso p{font-size:15px;color:var(--texto-sec);line-height:1.7}
-
-  .antes ul{list-style:none;display:grid;gap:14px;max-width:600px}
-  .antes li{position:relative;padding-left:26px;font-size:15px;color:var(--texto-sec);line-height:1.7}
-  .antes li::before{content:'';position:absolute;left:0;top:10px;width:10px;height:2px;background:var(--ambar)}
-  .antes li b{color:var(--texto);font-weight:600}
-  .aviso{margin-top:28px;max-width:600px;border-left:3px solid var(--ambar);padding:4px 0 4px 18px;font-size:14px;line-height:1.7;color:var(--texto-sec)}
-
-  .autor{padding:64px 0 72px}
-  .autor-box{display:flex;gap:22px;align-items:center;background:var(--tierra-noche);color:var(--arena);border-radius:20px;padding:26px}
-  .autor-box img{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover}
-  .autor-box p{font-size:15px;line-height:1.7;color:rgba(245,240,228,.82);margin-bottom:14px}
-  .autor-box .despedida{font-style:italic;color:var(--arena);margin-bottom:16px}
-  .links{display:flex;gap:10px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;padding:11px 20px;border-radius:100px;font-size:13px;font-weight:600;text-decoration:none;transition:transform .15s,background .2s}
+  .meta strong{display:block;font-size:17px;font-weight:700;line-height:1.3;margin-bottom:2px}
+  .meta span{font-size:13px;color:rgba(245,240,228,.68)}
+  .bar{position:relative;height:6px;background:rgba(245,240,228,.2);border-radius:6px;cursor:pointer}
+  .bar::after{content:'';position:absolute;inset:-14px 0}
+  .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--ambar-claro);border-radius:6px}
+  .times{display:flex;justify-content:space-between;font-size:12px;color:rgba(245,240,228,.62);margin-top:10px;font-variant-numeric:tabular-nums}
+  .player-foot{margin-top:16px;padding-top:14px;border-top:1px solid rgba(245,240,228,.12);font-size:13px;line-height:1.6;color:rgba(245,240,228,.72)}
+  .player-foot a{color:var(--ambar-claro);font-weight:600}
+  .final{display:none}
+  .done .final{display:block}
+  .done .player-foot.inicio{display:none}
+  .final p{font-size:15px;color:var(--arena);margin-bottom:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:100px;font:600 14px/1 'Inter',sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s var(--ease),background .2s,border-color .2s}
   .btn:hover{transform:translateY(-2px)}
-  .btn-fill{background:var(--ambar);color:#fff}.btn-fill:hover{background:#9c6428}
-  .btn-line{border:1.5px solid rgba(245,240,228,.4);color:var(--arena)}.btn-line:hover{border-color:var(--arena)}
+  .btn-fill{background:var(--ambar-btn);color:#fff}.btn-fill:hover{background:#82511f}
+  .btn-line{border:1.5px solid rgba(245,240,228,.4);color:var(--arena);background:transparent}.btn-line:hover{border-color:var(--arena)}
+  .btn-line-dark{border:1.5px solid rgba(46,32,16,.3);color:var(--texto);background:transparent}.btn-line-dark:hover{border-color:var(--texto)}
 
+  /* PRÁCTICA */
+  .practica{padding:84px 0 0}
+  .practica-grid{display:grid;gap:40px;align-items:start}
+  .ritmo{display:flex;flex-direction:column;align-items:center;gap:18px}
+  .ring{position:relative;width:168px;height:168px;border-radius:50%;border:1.5px solid rgba(46,32,16,.22);display:flex;align-items:center;justify-content:center}
+  .ring i{width:100%;height:100%;border-radius:50%;background:var(--ambar);transform:scale(.4);animation:resp 8s ease-in-out infinite}
+  .ring-label{position:relative;height:22px;width:140px;text-align:center;font-size:14px;font-weight:600;color:var(--texto)}
+  .ring-label span{position:absolute;inset:0;opacity:0}
+  .ring-label .a{animation:lab-in 8s ease-in-out infinite}
+  .ring-label .b{animation:lab-out 8s ease-in-out infinite}
+  .ritmo small{font-size:12px;color:var(--texto-sec);text-align:center;max-width:200px;line-height:1.5}
+  @keyframes resp{0%,100%{transform:scale(.4)}50%{transform:scale(1)}}
+  @keyframes lab-in{0%{opacity:0}8%,42%{opacity:1}50%,100%{opacity:0}}
+  @keyframes lab-out{0%,50%{opacity:0}58%,92%{opacity:1}100%{opacity:0}}
+  .practica h2{margin-bottom:12px}
+  .practica .lead{font-size:16px;color:var(--texto-sec);max-width:520px;margin-bottom:30px}
+  .pasos{list-style:none;position:relative;display:grid;gap:26px;padding-left:0;counter-reset:p}
+  .pasos li{position:relative;padding-left:56px;counter-increment:p}
+  .pasos li::before{content:counter(p);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--noche);color:var(--arena);font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .pasos li:not(:last-child)::after{content:'';position:absolute;left:17px;top:42px;bottom:-22px;width:2px;background:rgba(46,32,16,.14)}
+  .pasos strong{display:block;font-size:17px;font-weight:700;line-height:1.35;margin-bottom:4px}
+  .pasos p{font-size:15px;line-height:1.7;color:var(--texto-sec)}
+
+  /* ANTES */
+  .antes{padding:72px 0 0}
+  .antes-grid{display:grid;gap:28px}
+  .antes ul{list-style:none;display:grid;gap:14px}
+  .antes li{position:relative;padding-left:24px;font-size:15px;line-height:1.7;color:var(--texto-sec)}
+  .antes li::before{content:'';position:absolute;left:0;top:11px;width:10px;height:2px;background:var(--ambar-texto)}
+  .antes li b{color:var(--texto);font-weight:600}
+  .aviso{background:var(--arena-2);border-radius:14px;padding:20px 22px;font-size:14px;line-height:1.7;color:var(--texto-sec)}
+  .aviso b{display:block;color:var(--texto);font-weight:700;margin-bottom:6px;font-size:15px}
+
+  /* LEADS */
+  .sigue{margin-top:88px;background:var(--noche);color:var(--arena);padding:72px 0}
+  .sigue h2{margin-bottom:10px;max-width:520px}
+  .sigue .lead{font-size:16px;color:rgba(245,240,228,.78);max-width:500px;margin-bottom:34px}
+  .sigue-grid{display:grid;gap:36px}
+  .news label.t{display:block;font-size:15px;font-weight:700;margin-bottom:12px}
+  .news form{display:grid;gap:12px;max-width:460px}
+  .news input[type=email]{width:100%;background:rgba(245,240,228,.08);border:1.5px solid rgba(245,240,228,.22);border-radius:12px;padding:15px 16px;font:400 16px 'Inter',sans-serif;color:var(--arena);transition:border-color .2s}
+  .news input[type=email]::placeholder{color:rgba(245,240,228,.45)}
+  .news input[type=email]:focus{outline:none;border-color:var(--ambar-claro)}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.55;color:rgba(245,240,228,.72)}
+  .consent input{flex:none;margin-top:3px;width:16px;height:16px;accent-color:var(--ambar-btn)}
+  .consent a{color:var(--ambar-claro)}
+  .form-msg{font-size:14px;line-height:1.6;min-height:22px}
+  .form-msg.ok{color:var(--ambar-claro);font-weight:600}
+  .form-msg.err{color:#f0b9a0}
+  .comu{padding-top:30px;border-top:1px solid rgba(245,240,228,.14)}
+  .comu strong{display:block;font-size:15px;font-weight:700;margin-bottom:6px}
+  .comu p{font-size:14px;line-height:1.65;color:rgba(245,240,228,.75);margin-bottom:16px;max-width:420px}
+  .btn svg{width:18px;height:18px;fill:currentColor}
+
+  /* DIRECTO */
+  .directo{padding:72px 0}
+  .directo-grid{display:grid;gap:26px;align-items:center}
+  .directo-img{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
+  .directo-img img{width:100%;height:100%;object-fit:cover;display:block}
+  .directo h2{margin-bottom:12px}
+  .directo p{font-size:15px;line-height:1.75;color:var(--texto-sec);margin-bottom:22px;max-width:460px}
+  .acciones{display:flex;gap:10px;flex-wrap:wrap}
+  .despedida{margin-top:26px;font-style:italic;font-size:15px;color:var(--texto-sec)}
+
+  @media(min-width:760px){
+    .practica-grid{grid-template-columns:230px 1fr;gap:64px}
+    .ritmo{position:sticky;top:40px}
+    .antes-grid{grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+    .sigue-grid{grid-template-columns:1.15fr 1fr;gap:64px}
+    .comu{padding:0 0 0 56px;border-top:0;border-left:1px solid rgba(245,240,228,.14)}
+    .directo-grid{grid-template-columns:1fr 1.1fr;gap:56px}
+  }
   @media(max-width:560px){
-    .hero{padding:64px 0 130px}
+    .hero{padding-bottom:132px}
+    .marca{margin-bottom:40px}
     .player{padding:20px}
-    .paso{padding:20px}
-    .autor-box{flex-direction:column;align-items:flex-start}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .ring i,.ring-label span{animation:none}
+    .ring i{transform:scale(.7)}
+    .ring-label .a{opacity:1}
+    .btn,.play{transition:none}
   }
 </style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P6F5B69F" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-<header class="hero">
+<header class="hero dark">
   <div class="wrap">
-    <p class="kicker">Respiración guiada</p>
+    <a class="marca" href="/">Ram Peris</a>
+    <p class="kicker">Respiración guiada · 14 min</p>
     <h1>A una respiración de volver a ti</h1>
-    <p class="sub">Una práctica de catorce minutos para cuando tienes la mente acelerada, el cuerpo tenso o simplemente quieres unos minutos para ti.</p>
+    <p class="sub">Para cuando tienes la mente acelerada, el cuerpo tenso o simplemente quieres unos minutos para ti.</p>
   </div>
 </header>
 
 <div class="wrap player-wrap">
-  <div class="player" id="player">
+  <div class="player dark" id="player">
     <div class="player-top">
       <button class="play" id="play" aria-label="Reproducir">
-        <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-        <svg class="i-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
       </button>
-      <div class="meta"><strong>Respiración conectada</strong><span>Ram Peris · 14 min · Voz y música</span></div>
+      <div class="meta"><strong>Respiración conectada</strong><span>Ram Peris · Voz y música · Gratis</span></div>
     </div>
-    <div class="bar" id="bar" role="slider" aria-label="Progreso" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i id="fill"></i></div>
+    <div class="bar" id="bar" role="slider" aria-label="Progreso del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i id="fill"></i></div>
     <div class="times"><span id="cur">0:00</span><span id="dur">14:13</span></div>
     <audio id="audio" preload="metadata" src="/audio/respiracion-guiada-ram-peris.mp3"></audio>
-    <p class="player-note">Mejor con auriculares, sentado o tumbado.</p>
+    <p class="player-foot inicio">Mejor con auriculares, sentado o tumbado. No la hagas conduciendo ni en el agua. <a href="#antes">Antes de empezar</a></p>
+    <div class="player-foot final">
+      <p>Gracias por permitirte este espacio. Hasta la próxima respiración.</p>
+      <a class="btn btn-fill" href="#sigue" data-cta="final_player">Seguir practicando</a>
+    </div>
   </div>
 </div>
 
-<main class="wrap">
-  <section>
-    <p class="kicker">La práctica</p>
-    <h2>Qué vas a hacer</h2>
-    <p class="lead">Yo te acompaño y marco el ritmo durante toda la práctica. Tú solo sigues mi voz, mi respiración y la música.</p>
-    <div class="pasos">
-      <div class="paso"><span class="n">1</span><strong>Ritmo de cuatro y cuatro</strong><p>Inhalas durante cuatro segundos y exhalas durante cuatro. Un ritmo constante para acompasar la respiración y asentar el cuerpo.</p></div>
-      <div class="paso"><span class="n">2</span><strong>Tres rondas de respiración conectada</strong><p>Sin pausas entre una respiración y la siguiente. Inhalas profundo por la nariz, primero al abdomen y luego al pecho. Exhalas suave por la boca, sin forzar.</p></div>
-      <div class="paso"><span class="n">3</span><strong>Una pausa con los pulmones vacíos</strong><p>Al final de cada ronda vacías los pulmones y te quedas unos instantes en pausa. Después vuelves poco a poco a tu respiración natural.</p></div>
+<main>
+  <section class="practica">
+    <div class="wrap practica-grid">
+      <div class="ritmo" aria-hidden="true">
+        <div class="ring"><i></i></div>
+        <div class="ring-label"><span class="a">Inhala · 4 s</span><span class="b">Exhala · 4 s</span></div>
+        <small>Este es el ritmo que seguirás durante toda la práctica.</small>
+      </div>
+      <div>
+        <h2>Qué vas a hacer</h2>
+        <p class="lead">Yo te acompaño y marco el ritmo de principio a fin. Tú solo sigues mi voz, mi respiración y la música.</p>
+        <ol class="pasos">
+          <li><strong>Respiras al ritmo de cuatro y cuatro</strong><p>Cuatro segundos inhalando, cuatro exhalando. Un ritmo constante para acompasar la respiración y asentar el cuerpo.</p></li>
+          <li><strong>Haces tres rondas de respiración conectada</strong><p>Sin pausas entre una respiración y la siguiente. Inhalas profundo por la nariz, primero al abdomen y luego al pecho. Exhalas suave por la boca, sin forzar.</p></li>
+          <li><strong>Te quedas un momento con los pulmones vacíos</strong><p>Al final de cada ronda vacías el aire y permaneces unos instantes en pausa. Después vuelves poco a poco a tu respiración natural.</p></li>
+        </ol>
+      </div>
     </div>
   </section>
 
-  <section class="antes">
-    <p class="kicker">Antes de empezar</p>
-    <h2>Prepara el momento</h2>
-    <ul>
-      <li><b>Busca una postura cómoda.</b> Sentado con la espalda erguida o tumbado, lo que mejor te venga hoy.</li>
-      <li><b>Ponte auriculares</b> si puedes. La experiencia es más envolvente.</li>
-      <li><b>Tú decides hasta dónde llegar.</b> Si tu cuerpo te pide bajar la intensidad o descansar, hazlo y escúchalo.</li>
-      <li><b>Al terminar, no hay prisa.</b> Puedes quedarte en silencio el tiempo que necesites.</li>
-    </ul>
-    <p class="aviso">No hagas esta práctica mientras conduces, de pie ni en el agua. Si estás embarazada o tienes algún problema cardiovascular, epilepsia u otra condición médica, consúltalo antes con tu médico. Esta práctica no sustituye el consejo médico.</p>
-  </section>
-</main>
-
-<div class="autor">
-  <div class="wrap">
-    <div class="autor-box">
-      <img src="/img/respira-ram-peris-facilitador.webp" alt="Ram Peris, facilitador de breathwork" width="96" height="96" loading="lazy">
+  <section class="antes" id="antes">
+    <div class="wrap antes-grid">
       <div>
-        <p>Soy Ram. Guío sesiones de breathwork y sonido en Valencia. Si quieres vivirlo en directo, mira las próximas fechas.</p>
-        <p class="despedida">Hasta la próxima respiración.</p>
-        <div class="links">
-          <a class="btn btn-fill" href="/sesiones">Ver sesiones</a>
-          <a class="btn btn-line" href="https://www.instagram.com/ram_peris/" target="_blank" rel="noopener">@ram_peris</a>
+        <h2 style="margin-bottom:20px">Antes de empezar</h2>
+        <ul>
+          <li><b>Busca una postura cómoda.</b> Sentado con la espalda erguida o tumbado, lo que mejor te venga hoy.</li>
+          <li><b>Ponte auriculares</b> si puedes. La experiencia es mucho más envolvente.</li>
+          <li><b>Tú decides hasta dónde llegar.</b> Si tu cuerpo te pide bajar la intensidad o descansar, hazlo.</li>
+          <li><b>Al terminar, no hay prisa.</b> Quédate en silencio el tiempo que necesites.</li>
+        </ul>
+      </div>
+      <div class="aviso">
+        <b>Importante</b>
+        No hagas esta práctica mientras conduces, de pie ni en el agua. Si estás embarazada o tienes algún problema cardiovascular, epilepsia u otra condición médica, consúltalo antes con tu médico. Esta práctica no sustituye el consejo médico.
+      </div>
+    </div>
+  </section>
+
+  <section class="sigue dark" id="sigue">
+    <div class="wrap">
+      <h2>Si te ha sentado bien, sigue con ello</h2>
+      <p class="lead">Más prácticas guiadas y los avisos de las próximas sesiones, directamente donde mejor te venga.</p>
+      <div class="sigue-grid">
+        <div class="news">
+          <form id="news" novalidate>
+            <label class="t" for="email">Recíbelo en tu correo</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email" inputmode="email" required>
+            <label class="consent"><input type="checkbox" id="consent" required><span>Acepto recibir correos de Ram Peris y la <a href="/politica-privacidad" target="_blank" rel="noopener">política de privacidad</a>. Puedes darte de baja cuando quieras.</span></label>
+            <button class="btn btn-fill" type="submit" id="news-btn">Quiero recibirlo</button>
+            <p class="form-msg" id="news-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="comu" id="comu" hidden>
+          <strong>Comunidad de WhatsApp</strong>
+          <p>Un espacio para recibir prácticas y avisos de sesiones. Sin conversaciones de grupo: solo lo que te interesa.</p>
+          <a class="btn btn-line" id="comu-link" href="#" target="_blank" rel="noopener" data-cta="comunidad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.5-6.1c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100-1.400-.7-2.300-1.200-3.200-2.700-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.300-.2.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300 1.800.8 2.500.8 3.400.7.5-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>Unirme a la comunidad</a>
         </div>
       </div>
     </div>
-  </div>
-</div>
+  </section>
+
+  <section class="directo">
+    <div class="wrap directo-grid">
+      <div class="directo-img"><img src="/img/respira-ram-peris-facilitador.webp" alt="Ram Peris, facilitador de breathwork y sonido" width="640" height="640" loading="lazy"></div>
+      <div>
+        <h2>Vívelo en directo</h2>
+        <p>Soy Ram. Guío sesiones de breathwork y sonido en Valencia, con handpan, cuencos y gong en vivo. Si quieres probar la experiencia completa, mira las próximas fechas.</p>
+        <div class="acciones">
+          <a class="btn btn-fill" href="/agenda" data-cta="agenda">Ver próximas sesiones</a>
+          <a class="btn btn-line-dark" id="wa" href="#" target="_blank" rel="noopener" data-cta="whatsapp_directo">Escríbeme por WhatsApp</a>
+        </div>
+        <p class="despedida">Hasta la próxima respiración.</p>
+      </div>
+    </div>
+  </section>
+</main>
 
 <script>
 (function(){
+  /* ── Configuración ─────────────────────────────────────────── */
+  var COMUNIDAD_URL = '';   // pega aquí el enlace de invitación de la comunidad de WhatsApp (chat.whatsapp.com/...)
+  var WA_TEXT = 'Hola Ram, he escuchado la respiración guiada y me gustaría saber más sobre tus sesiones.';
+
+  function track(ev,extra){window.dataLayer=window.dataLayer||[];var o={event:ev};for(var k in (extra||{}))o[k]=extra[k];window.dataLayer.push(o)}
+
+  /* ── Reproductor ───────────────────────────────────────────── */
   var a=document.getElementById('audio'),p=document.getElementById('player'),b=document.getElementById('play'),
       bar=document.getElementById('bar'),fill=document.getElementById('fill'),cur=document.getElementById('cur'),dur=document.getElementById('dur');
+  var started=false,half=false;
   function f(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
   b.addEventListener('click',function(){a.paused?a.play():a.pause()});
-  a.addEventListener('play',function(){p.classList.add('playing');b.setAttribute('aria-label','Pausar')});
+  a.addEventListener('play',function(){p.classList.add('playing');p.classList.remove('done');b.setAttribute('aria-label','Pausar');if(!started){started=true;track('respira_play')}});
   a.addEventListener('pause',function(){p.classList.remove('playing');b.setAttribute('aria-label','Reproducir')});
+  a.addEventListener('ended',function(){p.classList.remove('playing');p.classList.add('done');track('respira_complete')});
   a.addEventListener('loadedmetadata',function(){dur.textContent=f(a.duration)});
   a.addEventListener('timeupdate',function(){
     var r=a.duration?a.currentTime/a.duration:0;
     fill.style.width=(r*100)+'%';cur.textContent=f(a.currentTime);bar.setAttribute('aria-valuenow',Math.round(r*100));
+    if(!half&&r>=.5){half=true;track('respira_50')}
   });
   bar.addEventListener('click',function(e){var r=bar.getBoundingClientRect();if(a.duration)a.currentTime=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width))*a.duration});
   bar.addEventListener('keydown',function(e){if(e.key==='ArrowRight')a.currentTime+=10;if(e.key==='ArrowLeft')a.currentTime-=10});
+
+  /* ── Enlaces ───────────────────────────────────────────────── */
+  document.getElementById('wa').href='https://wa.me/34641654863?text='+encodeURIComponent(WA_TEXT);
+  if(COMUNIDAD_URL){var c=document.getElementById('comu');document.getElementById('comu-link').href=COMUNIDAD_URL;c.hidden=false}
+  Array.prototype.forEach.call(document.querySelectorAll('[data-cta]'),function(el){
+    el.addEventListener('click',function(){track('respira_cta',{cta:el.getAttribute('data-cta')})});
+  });
+
+  /* ── Newsletter (Brevo, vía /api/subscribe) ────────────────── */
+  var form=document.getElementById('news'),msg=document.getElementById('news-msg'),btn=document.getElementById('news-btn');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    msg.className='form-msg';
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Revisa el correo: parece que falta algo.';msg.classList.add('err');return}
+    if(!document.getElementById('consent').checked){msg.textContent='Marca la casilla para poder enviártelo.';msg.classList.add('err');return}
+    btn.disabled=true;btn.textContent='Enviando…';
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:'respira'})})
+      .then(function(r){
+        if(!r.ok)throw 0;
+        track('respira_lead',{method:'newsletter'});
+        form.innerHTML='<p class="form-msg ok">Listo. Ya estás dentro. Pronto tendrás noticias mías.</p>';
+      })
+      .catch(function(){btn.disabled=false;btn.textContent='Quiero recibirlo';msg.textContent='No se ha podido enviar. Inténtalo de nuevo en un momento.';msg.classList.add('err')});
+  });
 })();
 </script>
 </body>
