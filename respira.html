@@ -163,15 +163,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .wave span.on{background:var(--ambar-claro)}
   .playing .wave span.on:last-of-type{background:#fff}
   /* ritmo en tarjeta oscura con halo */
-  .ritmo{background:var(--noche);border-radius:26px;padding:34px 24px 26px;color:var(--arena);position:relative;overflow:hidden}
-  .ritmo::before{content:'';position:absolute;left:50%;top:38%;width:300px;height:300px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(184,122,58,.35),transparent 70%)}
-  .ritmo .ring,.ritmo .ring-label,.ritmo small{position:relative}
-  .ring{border-color:rgba(245,240,228,.28)}
-  .ring::before,.ring::after{content:'';position:absolute;inset:-16px;border-radius:50%;border:1px solid rgba(245,240,228,.1)}
-  .ring::after{inset:-34px;border-color:rgba(245,240,228,.05)}
-  .ring i{background:radial-gradient(circle at 35% 30%,#e0a566,var(--ambar) 60%,#8a5a22);box-shadow:0 0 40px rgba(226,178,122,.45)}
-  .ring-label{color:var(--arena)}
-  .ritmo small{color:rgba(245,240,228,.65)}
+  .ritmo{padding:34px 0 6px;gap:46px;position:relative}
+  .ring{border-color:rgba(46,32,16,.26)}
+  .ring::before,.ring::after{content:'';position:absolute;inset:-16px;border-radius:50%;border:1px solid rgba(46,32,16,.12)}
+  .ring::after{inset:-34px;border-color:rgba(46,32,16,.06)}
+  .ring i{background:radial-gradient(circle at 35% 30%,#e0a566,var(--ambar) 60%,#8a5a22);box-shadow:0 10px 34px rgba(184,122,58,.35)}
   /* comunidad: bloque con móvil */
   .sigue{position:relative;overflow:hidden}
   .sigue::before{content:'';position:absolute;right:-8%;top:-10%;width:60%;height:90%;background:radial-gradient(closest-side,rgba(184,122,58,.22),transparent 70%);pointer-events:none}
