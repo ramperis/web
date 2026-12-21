@@ -7,6 +7,7 @@ const ROOT     = __dirname;
 
 const EXCLUDE = new Set([
   '404.html',
+  'respira.html',
   'gestion.html',
   'aviso-legal.html',
   'privacidad.html',
