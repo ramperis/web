@@ -428,7 +428,9 @@
     "2026-12-22": {
       "done": [
         "no_videojuegos",
-        "ingles"
+        "ingles",
+        "limpiar",
+        "gracias"
       ]
     }
   }
