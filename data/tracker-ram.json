@@ -411,7 +411,8 @@
     },
     "2026-12-23": {
       "done": [
-        "cantar"
+        "cantar",
+        "editar"
       ]
     }
   }
