@@ -488,7 +488,9 @@
       "done": [
         "meditar",
         "limpiar",
-        "gracias"
+        "gracias",
+        "hablarme",
+        "no_videojuegos"
       ]
     }
   }
