@@ -517,7 +517,9 @@
       "done": [
         "limpiar",
         "gracias",
-        "hablarme"
+        "hablarme",
+        "llamada",
+        "no_videojuegos"
       ]
     }
   }
