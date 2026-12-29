@@ -520,7 +520,8 @@
         "hablarme",
         "llamada",
         "no_videojuegos",
-        "leer"
+        "leer",
+        "editar"
       ]
     }
   }
