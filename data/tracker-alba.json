@@ -528,7 +528,9 @@
     },
     "2026-12-30": {
       "done": [
-        "limpiar"
+        "limpiar",
+        "gracias",
+        "hablarme"
       ]
     }
   }
