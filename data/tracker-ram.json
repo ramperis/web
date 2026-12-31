@@ -504,7 +504,8 @@
     "2026-12-31": {
       "done": [
         "cantar",
-        "madrugar"
+        "madrugar",
+        "editar"
       ]
     }
   }
