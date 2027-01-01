@@ -552,6 +552,11 @@
         "bailar",
         "meditar"
       ]
+    },
+    "2027-01-01": {
+      "done": [
+        "gracias"
+      ]
     }
   }
 }
