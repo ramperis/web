@@ -560,7 +560,8 @@
         "no_videojuegos",
         "leer",
         "limpiar",
-        "cantar"
+        "cantar",
+        "editar"
       ]
     }
   }
