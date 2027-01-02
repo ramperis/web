@@ -566,7 +566,9 @@
     },
     "2027-01-02": {
       "done": [
-        "deporte"
+        "deporte",
+        "meditar",
+        "limpiar"
       ]
     }
   }
